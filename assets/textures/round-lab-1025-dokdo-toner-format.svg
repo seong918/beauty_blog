@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Brand-neutral watery toner-format illustration</title>
+  <desc id="desc">Abstract transparent blue-green layers, ripples, and droplets representing a generic watery toner format, not the Round Lab product or a tested swatch.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6fbfb"/>
+      <stop offset="1" stop-color="#e0f0ed"/>
+    </linearGradient>
+    <radialGradient id="drop" cx="40%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".92"/>
+      <stop offset=".45" stop-color="#9ed4d2" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#2d7f83" stop-opacity=".86"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#376c6c" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" rx="36" fill="url(#bg)"/>
+  <path d="M0 520 C185 455 315 620 510 540 C708 458 850 618 1200 488 L1200 800 L0 800 Z" fill="#7fc0ba" opacity=".34"/>
+  <path d="M0 594 C210 520 360 704 590 608 C790 525 955 650 1200 570 L1200 800 L0 800 Z" fill="#4c9f9d" opacity=".27"/>
+  <ellipse cx="602" cy="603" rx="370" ry="86" fill="none" stroke="#fff" stroke-width="16" opacity=".82"/>
+  <ellipse cx="602" cy="603" rx="265" ry="58" fill="none" stroke="#d6eeeb" stroke-width="10" opacity=".9"/>
+  <path d="M605 115 C560 184 490 267 490 350 C490 429 540 486 605 486 C671 486 720 429 720 350 C720 267 651 184 605 115 Z" fill="url(#drop)" filter="url(#shadow)"/>
+  <ellipse cx="565" cy="292" rx="34" ry="76" fill="#fff" opacity=".38" transform="rotate(26 565 292)"/>
+  <circle cx="840" cy="238" r="42" fill="url(#drop)" opacity=".74"/>
+  <circle cx="382" cy="220" r="25" fill="url(#drop)" opacity=".58"/>
+  <circle cx="920" cy="380" r="19" fill="url(#drop)" opacity=".48"/>
+  <text x="600" y="708" text-anchor="middle" fill="#2e6668" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">GENERIC WATERY TONER FORMAT</text>
+  <text x="600" y="744" text-anchor="middle" fill="#5f7d7e" font-family="Arial, Helvetica, sans-serif" font-size="19">Brand-neutral vector · not a product photo or tested swatch</text>
+</svg>

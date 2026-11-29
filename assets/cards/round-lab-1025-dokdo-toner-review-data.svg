@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Round Lab 1025 Dokdo Toner review-data card</title>
+  <desc id="desc">Skincare sales rank 21, 4.8 stars from 40,483 review records, 84 percent five-star, with leading poll shares of 64 percent combination skin, 55 percent moisture concern, and 64 percent gentle response.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef8f8"/>
+      <stop offset="1" stop-color="#dceee9"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f7f80"/>
+      <stop offset="1" stop-color="#6ea68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="36" fill="url(#bg)"/>
+  <circle cx="1080" cy="92" r="126" fill="#fff" opacity=".48"/>
+  <circle cx="1120" cy="565" r="205" fill="#bcded8" opacity=".33"/>
+  <text x="72" y="78" fill="#205e60" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="2">THE K-BEAUTY DATA DESK</text>
+  <text x="72" y="145" fill="#173b3c" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800">Round Lab 1025 Dokdo Toner</text>
+  <text x="72" y="187" fill="#426364" font-family="Arial, Helvetica, sans-serif" font-size="23">Olive Young Korea aggregate display · captured 2026-11-29</text>
+  <g transform="translate(72 230)">
+    <rect width="320" height="142" rx="22" fill="#fff" opacity=".92"/>
+    <text x="28" y="42" fill="#587071" font-family="Arial, Helvetica, sans-serif" font-size="20">SKINCARE SALES RANK</text>
+    <text x="28" y="112" fill="#173b3c" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800">#21</text>
+  </g>
+  <g transform="translate(416 230)">
+    <rect width="320" height="142" rx="22" fill="#fff" opacity=".92"/>
+    <text x="28" y="42" fill="#587071" font-family="Arial, Helvetica, sans-serif" font-size="20">DISPLAYED RATING</text>
+    <text x="28" y="108" fill="#173b3c" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800">4.8 / 5</text>
+  </g>
+  <g transform="translate(760 230)">
+    <rect width="368" height="142" rx="22" fill="#fff" opacity=".92"/>
+    <text x="28" y="42" fill="#587071" font-family="Arial, Helvetica, sans-serif" font-size="20">LINKED REVIEW RECORDS</text>
+    <text x="28" y="108" fill="#173b3c" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800">40,483</text>
+  </g>
+  <text x="72" y="425" fill="#173b3c" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">5-star share</text>
+  <rect x="72" y="446" width="1056" height="26" rx="13" fill="#c6ddda"/>
+  <rect x="72" y="446" width="887" height="26" rx="13" fill="url(#bar)"/>
+  <text x="1070" y="425" fill="#173b3c" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800">84%</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="72" y="510" width="320" height="70" rx="18" fill="#fff" opacity=".9"/>
+    <text x="94" y="540" fill="#587071" font-size="17">SKIN-TYPE LEAD</text><text x="94" y="566" fill="#173b3c" font-size="22" font-weight="700">Combination 64%</text>
+    <rect x="416" y="510" width="320" height="70" rx="18" fill="#fff" opacity=".9"/>
+    <text x="438" y="540" fill="#587071" font-size="17">CONCERN LEAD</text><text x="438" y="566" fill="#173b3c" font-size="22" font-weight="700">Moisture 55%</text>
+    <rect x="760" y="510" width="368" height="70" rx="18" fill="#fff" opacity=".9"/>
+    <text x="782" y="540" fill="#587071" font-size="17">IRRITATION-POLL LEAD</text><text x="782" y="566" fill="#173b3c" font-size="22" font-weight="700">Gentle 64%</text>
+  </g>
+</svg>

@@ -2,6 +2,18 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Round Lab 1025 Dokdo Toner: What 40,483 Olive Young Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/round-lab-1025-dokdo-toner.html
+- Published: 2026-11-29
+- Summary: Round Lab 1025 Dokdo Toner analysis: 4.8 stars from 40,483 Olive Young Korea review records, skincare rank 21, star shares, shopper polls, and evidence limits.
+- Rating: 4.8 / 5 from 40,483 reviews (5★ 84% · 4★ 12% · 3★ 3% · 2★ 0% · 1★ 0%; displayed rows total 99% after rounding)
+- Skin-type poll: combination 64% · oily 27% · dry 9%
+- Concern poll: moisture 55% · soothing 45% · wrinkle / brightening 0%
+- Irritation poll: gentle 64% · ordinary 36% · felt irritation 0%
+- Anonymous aggregate themes: no stable retailer-generated theme summary was used; none was inferred from individual review text.
+- Limits: retailer-displayed rounded aggregates; promotional 500 ml award plan with 200 ml toner and 20 ml serum additions; undisclosed poll denominators; linked records may cover related configurations; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, raw star counts, sensory test, or universal suitability claim.
+
 ## Anua PDRN Hyaluronic Acid 100 Moisture Cream: What 9,704 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-pdrn-hyaluronic-acid-100-moisture-cream.html
