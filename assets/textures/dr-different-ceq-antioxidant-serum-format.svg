@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">Brand-neutral serum-format illustration</title>
+<desc id="desc">An abstract code-drawn illustration of translucent amber drops above a glass-like liquid pool. It does not depict the actual product or a tested texture.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf1"/><stop offset="1" stop-color="#ead4b9"/></linearGradient><radialGradient id="pool"><stop stop-color="#edb76c" stop-opacity=".72"/><stop offset=".7" stop-color="#b86731" stop-opacity=".38"/><stop offset="1" stop-color="#83452a" stop-opacity=".08"/></radialGradient><linearGradient id="drop" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff4cf" stop-opacity=".92"/><stop offset=".48" stop-color="#db8e44" stop-opacity=".78"/><stop offset="1" stop-color="#8c482a" stop-opacity=".72"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<ellipse cx="600" cy="644" rx="390" ry="72" fill="#76442f" opacity=".16" filter="url(#shadow)"/>
+<ellipse cx="600" cy="606" rx="420" ry="105" fill="url(#pool)"/><ellipse cx="600" cy="592" rx="330" ry="58" fill="#fff4da" opacity=".32"/>
+<path d="M600 110 C540 215 500 278 500 356 C500 430 545 482 600 482 C655 482 700 430 700 356 C700 278 660 215 600 110Z" fill="url(#drop)"/><ellipse cx="565" cy="290" rx="32" ry="73" fill="#fff" opacity=".32" transform="rotate(18 565 290)"/>
+<path d="M360 250 C327 310 304 348 304 393 C304 439 330 471 362 471 C394 471 420 439 420 393 C420 348 395 310 360 250Z" fill="url(#drop)" opacity=".76"/>
+<path d="M842 214 C806 279 782 322 782 369 C782 418 810 452 844 452 C878 452 906 418 906 369 C906 322 880 279 842 214Z" fill="url(#drop)" opacity=".68"/>
+<circle cx="1010" cy="170" r="20" fill="#d98d45" opacity=".28"/><circle cx="222" cy="184" r="34" fill="#f5c883" opacity=".34"/><circle cx="940" cy="536" r="27" fill="#fff" opacity=".28"/>
+<text x="600" y="742" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="24" font-weight="700" fill="#674632">GENERIC SERUM-FORMAT ILLUSTRATION · NOT A PRODUCT PHOTO</text>
+</svg>
