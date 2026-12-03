@@ -2,6 +2,18 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Favorite Moisture Tank Serum: What 2,648 K-Beauty Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/favorite-moisture-tank-serum.html
+- Published: 2026-12-03
+- Summary: Favorite Moisture Tank Serum analysis: 5.0 stars from 2,648 K-beauty retail review records, skincare rank 58, rounded star shares, shopper polls, anonymous themes, and evidence limits.
+- Rating: 5.0 / 5 from 2,648 reviews (displayed 5★ 100% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%; rounded rows)
+- Skin-type poll: dry 48% · combination 46% · oily 7% (displayed rows total 101% after rounding)
+- Concern poll: moisture 86% · soothing 10% · wrinkle / brightening 3% (displayed rows total 99% after rounding)
+- Irritation poll: gentle 92% · ordinary 8% · felt irritation 1% (displayed rows total 101% after rounding)
+- Anonymous aggregate themes: 98% positive classification in an undisclosed recent subset; broad themes concerned makeup preparation impressions, a light or quick-finishing feel, and moisture or glow impressions.
+- Limits: no product test, raw star counts, poll denominators, summary-subset size, controlled makeup endpoint, formula audit, or individual-review reproduction.
+
 ## Cefolab Biogenic Essence Blended Formula 50%: What 3,600 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/cefolab-biogenic-essence-blended-formula-50.html
