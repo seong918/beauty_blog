@@ -2,6 +2,18 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Medicube PDRN Pink Collagen Capsule Cream: What 3,028 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/medicube-pdrn-pink-collagen-capsule-cream.html
+- Published: 2026-12-04
+- Summary: Medicube PDRN Pink Collagen Capsule Cream analysis: 4.8 stars from 3,028 Olive Young Korea review records, skincare rank 62, star shares, shopper polls, anonymous themes, and evidence limits.
+- Rating: 4.8 / 5 from 3,028 reviews (5★ 84% · 4★ 10% · 3★ 4% · 2★ 1% · 1★ 1%)
+- Skin-type poll: dry 51% · combination 45% · oily 5% (displayed rows total 101% after rounding)
+- Concern poll: moisture 66% · soothing 19% · wrinkle / brightening 15%
+- Irritation poll: gentle 70% · ordinary 27% · felt irritation 3%
+- Anonymous aggregate themes: 92% positive classification in an undisclosed recent subset; broad themes concerned moisture or nourishment impressions, mild-feeling use, and glow or smoother-looking skin impressions.
+- Limits: no product test, raw star counts, poll denominators, summary-subset size, formula audit, ingredient-identity or concentration verification, controlled clinical endpoint, or individual-review reproduction.
+
 ## Favorite Moisture Tank Serum: What 2,648 K-Beauty Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/favorite-moisture-tank-serum.html
