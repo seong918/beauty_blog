@@ -2,6 +2,18 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Sungboon Editor Green Tomato NMN Pore Lifting Ampoule: What 4,122 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/sungboon-editor-green-tomato-nmn-pore-lifting-ampoule.html
+- Published: 2026-12-05
+- Summary: Sungboon Editor Green Tomato NMN Pore Lifting Ampoule analysis: 4.7 stars from 4,122 Olive Young Korea review records, skincare rank 55, star shares, shopper polls, anonymous themes, and evidence limits.
+- Rating: 4.7 / 5 from 4,122 reviews (5★ 82% · 4★ 11% · 3★ 5% · 2★ 1% · 1★ 0%; displayed rows total 99% after rounding)
+- Skin-type poll: combination 63% · dry 25% · oily 12%
+- Concern poll: soothing 43% · moisture 38% · wrinkle / brightening 19%
+- Irritation poll: gentle 66% · ordinary 32% · felt irritation 2%
+- Anonymous aggregate themes: 91% positive classification in an undisclosed recent subset; broad themes concerned a light or quick-absorbing feel, smoother-feeling or makeup-adherence impressions, and mild-feeling use.
+- Limits: no product test, raw star counts, poll denominators, summary-subset size, formula audit, named-ingredient identity or concentration verification, controlled pore or lifting endpoint, or individual-review reproduction.
+
 ## Medicube PDRN Pink Collagen Capsule Cream: What 3,028 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/medicube-pdrn-pink-collagen-capsule-cream.html
