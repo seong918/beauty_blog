@@ -2,6 +2,18 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Favorite Daily Cream Toner: What 1,422 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/favorite-daily-cream-toner.html
+- Published: 2026-12-09
+- Summary: Favorite Daily Cream Toner analysis: 5.0 stars from 1,422 Olive Young Korea review records, skincare rank 11, star shares, shopper polls, anonymous themes, and evidence limits.
+- Rating: 5.0 / 5 from 1,422 reviews (displayed 5★ 100% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%; rounded rows)
+- Skin-type poll: dry 53% · combination 41% · oily 6%
+- Concern poll: moisture 91% · soothing 7% · wrinkle / brightening 2%
+- Irritation poll: gentle 95% · ordinary 5% · felt irritation 0%
+- Anonymous aggregate themes: 100% positive classification in an undisclosed recent subset; broad themes concerned makeup preparation or adhesion impressions, relief from a tight or dry feeling, and a light or quick-finishing application experience.
+- Limits: no product test, raw star counts, poll denominators, summary-subset size, controlled hydration or makeup endpoint, formula audit, sensory test, or individual-review reproduction.
+
 ## Sungboon Editor Green Tomato NMN Pore Lifting Ampoule: What 4,122 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/sungboon-editor-green-tomato-nmn-pore-lifting-ampoule.html

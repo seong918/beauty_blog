@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Generic cream-toner format illustration</title>
+  <desc id="desc">Abstract cream-colored liquid ribbons and droplets illustrating a generic milky toner format without depicting a product or package.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8eee7"/><stop offset="1" stop-color="#e7cfc3"/></linearGradient><linearGradient id="milk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf9"/><stop offset=".55" stop-color="#f7e9df"/><stop offset="1" stop-color="#d9b4a2"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#765345" flood-opacity=".2"/></filter></defs>
+  <rect width="1200" height="800" rx="36" fill="url(#bg)"/>
+  <circle cx="1040" cy="120" r="220" fill="#fff" opacity=".35"/><circle cx="140" cy="710" r="260" fill="#b8755c" opacity=".1"/>
+  <path d="M110 480 C260 335 350 620 520 465 S790 275 1110 390 C970 520 815 555 620 520 S300 535 110 480Z" fill="url(#milk)" filter="url(#shadow)"/>
+  <path d="M155 405 C300 270 430 485 585 380 S865 225 1070 315" fill="none" stroke="#fffaf5" stroke-width="52" stroke-linecap="round" opacity=".9"/>
+  <path d="M255 560 C420 450 520 650 720 520 S935 430 1050 475" fill="none" stroke="#dcae98" stroke-width="20" stroke-linecap="round" opacity=".55"/>
+  <g fill="#fffaf6" opacity=".92" filter="url(#shadow)"><path d="M328 180 C328 180 256 276 256 326a72 72 0 0 0 144 0c0-50-72-146-72-146Z"/><path d="M900 160 C900 160 842 238 842 279a58 58 0 0 0 116 0c0-41-58-119-58-119Z"/><path d="M763 614 C763 614 719 673 719 704a44 44 0 0 0 88 0c0-31-44-90-44-90Z"/></g>
+  <text x="70" y="80" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#815e50">GENERIC FORMAT ILLUSTRATION</text>
+  <text x="70" y="116" font-family="system-ui,sans-serif" font-size="20" fill="#846e64">Milky liquid ribbons and droplets · not a product swatch or photograph</text>
+</svg>
