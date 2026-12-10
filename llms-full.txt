@@ -2,6 +2,17 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## TOM The Glow Signature: What 305 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/tom-the-glow-signature.html
+- Published: 2026-12-10
+- Summary: TOM The Glow Signature analysis: 4.6 stars from 305 Olive Young Korea review records, skincare rank 7, star shares, device context, and strict evidence limits.
+- Rating: 4.6 / 5 from 305 reviews (displayed 5★ 76% · 4★ 16% · 3★ 4% · 2★ 1% · 1★ 3%; rounded rows total 100%)
+- Shopper polls: no usable skin-type, concern, or irritation distribution was exposed.
+- Anonymous aggregate themes: no stable retailer-generated aggregate-theme summary was exposed or used.
+- Offer context: skincare sales rank 7; ₩599,000 reference price and promotional price starting at ₩409,000; cream-beige and nude-pink set or standalone options were grouped in the listing.
+- Limits: no product test, raw star counts, option-level rating split, shopper-poll denominator, technical specification audit, safety test, clinical endpoint, durability record, individual-review reproduction, or user-image use.
+
 ## Favorite Daily Cream Toner: What 1,422 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/favorite-daily-cream-toner.html
