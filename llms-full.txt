@@ -2,6 +2,19 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Rejuran Healer Turnover Ampoule Dual Effect: What 15,513 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/rejuran-healer-turnover-ampoule-dual-effect.html
+- Published: 2026-12-11
+- Summary: Rejuran Healer Turnover Ampoule Dual Effect analysis: 4.9 stars from 15,513 Olive Young Korea review records, skincare rank 13, star shares, shopper polls, anonymous themes, and evidence limits.
+- Rating: 4.9 / 5 from 15,513 reviews (displayed 5★ 90% · 4★ 7% · 3★ 2% · 2★ 0% · 1★ 0%; rounded rows total 99%)
+- Skin-type poll: combination 54% · dry 41% · oily 5%
+- Concern poll: moisture 48% · wrinkle / brightening 33% · soothing 19%
+- Irritation poll: gentle 79% · ordinary 20% · felt irritation 1%
+- Anonymous aggregate themes: 92% positive classification in an undisclosed recent subset; broad themes concerned moisture or glow impressions, smoother-feeling skin or elasticity and makeup-adherence impressions, and mild-feeling or nourishing use.
+- Offer context: skincare sales rank 13; two-unit 10 ml plan; ₩50,000 reference price and promotional price beginning at ₩36,450 at capture.
+- Limits: no product test, raw star counts, poll denominators, summary-subset size, controlled hydration, elasticity, wrinkle, brightening, or soothing endpoint, formula audit, c-PDRN identity or concentration verification, sensory test, or individual-review reproduction.
+
 ## TOM The Glow Signature: What 305 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/tom-the-glow-signature.html
