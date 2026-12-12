@@ -2,6 +2,19 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Dear Dahlia Endless Skin Cream Mist: What 799 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/dear-dahlia-endless-skin-cream-mist.html
+- Published: 2026-12-12
+- Summary: Dear Dahlia Endless Skin Cream Mist analysis: 5.0 stars from 799 Olive Young Korea review records, skincare rank 44, star shares, shopper polls, anonymous themes, and strict evidence limits.
+- Rating: 5.0 / 5 from 799 reviews (displayed 5★ 99% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%; rounded rows total 99%)
+- Skin-type poll: dry 63% · combination 33% · oily 4%
+- Concern poll: moisture 90% · soothing 5% · wrinkle / brightening 5%
+- Irritation poll: gentle 95% · ordinary 4% · felt irritation 1%
+- Anonymous aggregate themes: 98% positive classification in an undisclosed recent subset; broad themes concerned longer-lasting moisture impressions, makeup-adherence impressions, and container convenience.
+- Offer context: skincare sales rank 44; 100 ml option; ₩32,000 displayed price at capture.
+- Limits: no product test, raw star counts, poll denominators, summary-subset size, controlled hydration or makeup endpoint, formula audit, spray-pattern test, sensory test, or individual-review reproduction.
+
 ## Rejuran Healer Turnover Ampoule Dual Effect: What 15,513 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rejuran-healer-turnover-ampoule-dual-effect.html

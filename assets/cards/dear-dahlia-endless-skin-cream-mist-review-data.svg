@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Dear Dahlia Endless Skin Cream Mist aggregate review data</title>
+  <desc id="desc">Skincare sales rank 44, 5.0 stars from 799 review records, 99 percent five-star, dry skin 63 percent, moisture concern 90 percent, and gentle response 95 percent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#f3e1ea"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a9507a"/><stop offset="1" stop-color="#da8aaf"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#5c3047" flood-opacity=".15"/></filter>
+  </defs>
+  <rect width="1200" height="630" rx="34" fill="url(#bg)"/>
+  <circle cx="1060" cy="84" r="118" fill="#edd0df" opacity=".6"/><circle cx="92" cy="570" r="150" fill="#f7dfe9" opacity=".75"/>
+  <text x="74" y="82" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#8a4d6b" letter-spacing="2">AGGREGATE REVIEW SNAPSHOT · 2026-12-12</text>
+  <text x="74" y="136" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#452d3b">Dear Dahlia Endless Skin Cream Mist</text>
+  <g filter="url(#shadow)">
+    <rect x="74" y="178" width="330" height="178" rx="24" fill="#fff"/>
+    <text x="108" y="222" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#8a6678">SKINCARE SALES RANK</text>
+    <text x="108" y="316" font-family="Arial, sans-serif" font-size="92" font-weight="900" fill="#a9507a">44</text>
+    <rect x="430" y="178" width="696" height="178" rx="24" fill="#fff"/>
+    <text x="466" y="222" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#8a6678">DISPLAYED RATING</text>
+    <text x="466" y="309" font-family="Arial, sans-serif" font-size="74" font-weight="900" fill="#452d3b">5.0</text>
+    <text x="615" y="305" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#c36c97">★★★★★</text>
+    <text x="858" y="305" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#6c5360">799 records</text>
+  </g>
+  <text x="74" y="408" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#785668">DISPLAYED FIVE-STAR SHARE</text>
+  <rect x="74" y="430" width="1052" height="28" rx="14" fill="#ead9e2"/><rect x="74" y="430" width="1041" height="28" rx="14" fill="url(#bar)"/>
+  <text x="1080" y="414" text-anchor="end" font-family="Arial, sans-serif" font-size="28" font-weight="800" fill="#8e4569">99%</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="74" y="494" width="330" height="88" rx="18" fill="#fff" opacity=".9"/><text x="102" y="529" font-size="17" font-weight="700" fill="#8a6678">LARGEST SKIN POLL</text><text x="102" y="561" font-size="25" font-weight="800" fill="#452d3b">Dry · 63%</text>
+    <rect x="430" y="494" width="330" height="88" rx="18" fill="#fff" opacity=".9"/><text x="458" y="529" font-size="17" font-weight="700" fill="#8a6678">LARGEST CONCERN POLL</text><text x="458" y="561" font-size="25" font-weight="800" fill="#452d3b">Moisture · 90%</text>
+    <rect x="786" y="494" width="340" height="88" rx="18" fill="#fff" opacity=".9"/><text x="814" y="529" font-size="17" font-weight="700" fill="#8a6678">GENTLE RESPONSE</text><text x="814" y="561" font-size="25" font-weight="800" fill="#452d3b">95%</text>
+  </g>
+  <text x="74" y="610" font-family="Arial, sans-serif" font-size="15" fill="#806b76">Retailer-displayed rounded aggregates; not clinical evidence or an individual recommendation.</text>
+</svg>

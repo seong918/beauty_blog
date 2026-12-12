@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Generic cream-mist format illustration</title>
+  <desc id="desc">A brand-neutral abstract spray bottle, fine droplets, and layered cream-like ribbons. It does not depict the Dear Dahlia product or packaging.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffafb"/><stop offset="1" stop-color="#efd9e4"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".92"/><stop offset="1" stop-color="#dca6bf" stop-opacity=".55"/></linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff"/><stop offset=".55" stop-color="#f8dce8"/><stop offset="1" stop-color="#c9799f"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#6a334e" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="980" cy="142" r="170" fill="#e8bfd2" opacity=".5" filter="url(#soft)"/><circle cx="185" cy="675" r="180" fill="#fff" opacity=".75" filter="url(#soft)"/>
+  <g filter="url(#shadow)">
+    <rect x="165" y="226" width="275" height="432" rx="74" fill="url(#glass)" stroke="#9e5d7c" stroke-width="5"/>
+    <rect x="224" y="151" width="156" height="96" rx="28" fill="#6c3c53"/>
+    <path d="M303 151v-43h120c28 0 43 15 43 38v19h-72v-12h-91z" fill="#6c3c53"/>
+    <rect x="208" y="421" width="189" height="132" rx="34" fill="#fff" opacity=".72"/>
+    <path d="M213 465c52-33 109-37 179-3v73H213z" fill="#d989ad" opacity=".5"/>
+  </g>
+  <g fill="#b45f89" opacity=".78">
+    <circle cx="536" cy="174" r="9"/><circle cx="579" cy="145" r="7"/><circle cx="625" cy="181" r="12"/><circle cx="672" cy="135" r="8"/><circle cx="724" cy="168" r="11"/><circle cx="779" cy="124" r="6"/><circle cx="827" cy="160" r="9"/>
+    <circle cx="560" cy="230" r="6"/><circle cx="619" cy="240" r="9"/><circle cx="683" cy="214" r="6"/><circle cx="750" cy="238" r="8"/><circle cx="817" cy="218" r="5"/>
+  </g>
+  <path d="M495 522c119-108 205-115 315-43 93 61 176 54 279-24" fill="none" stroke="url(#cream)" stroke-width="70" stroke-linecap="round" opacity=".95"/>
+  <path d="M514 632c92-76 181-84 281-25 107 63 196 58 289-12" fill="none" stroke="#fff" stroke-width="38" stroke-linecap="round" opacity=".8"/>
+  <path d="M560 395c78-55 157-58 235-8 82 53 157 47 235-14" fill="none" stroke="#f6cddd" stroke-width="24" stroke-linecap="round" opacity=".9"/>
+  <g font-family="Arial, sans-serif" fill="#5a3a4a">
+    <text x="94" y="82" font-size="24" font-weight="700" letter-spacing="2">GENERIC FORMAT STUDY</text>
+    <text x="94" y="124" font-size="18">Brand-neutral spray and cream-ribbon abstraction</text>
+    <text x="94" y="748" font-size="18">Not a product image · not a packaging replica · not evidence of texture, color, spray pattern, or finish</text>
+  </g>
+</svg>
