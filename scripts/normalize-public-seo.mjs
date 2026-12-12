@@ -43,6 +43,10 @@ const guideLinks = [
     label: "Best K-beauty moisturizers for dry vs combination skin",
   },
   {
+    href: "guides/best-korean-serum-for-dry-skin.html",
+    label: "Best Korean serum for dry skin: 8 hydrating picks by review data",
+  },
+  {
     href: "guides/pdrn-vs-hyaluronic-acid-k-beauty-review-data.html",
     label: "PDRN vs hyaluronic acid serum: what does the data say?",
   },
