@@ -2,6 +2,17 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Medicube AGE-R Booster Glow: What 232 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/medicube-age-r-booster-glow.html
+- Published: 2026-12-14
+- Summary: Medicube AGE-R Booster Glow analysis: 4.8 stars from 232 Olive Young Korea review records, skincare rank 28, star shares, anonymous themes, device context, and strict evidence limits.
+- Rating: 4.8 / 5 from 232 reviews (displayed 5★ 84% · 4★ 12% · 3★ 3% · 2★ 0% · 1★ 1%; rounded rows total 100%)
+- Shopper polls: no usable skin-type, concern, or irritation distribution was exposed.
+- Anonymous aggregate themes: 90% positive classification in an undisclosed recent subset; broad themes concerned application or absorption and glow impressions, mild-feeling or comfortable use, and value or convenience.
+- Offer context: skincare sales rank 28; ₩388,500 reference price and promotional price starting at ₩259,000; Hello Kitty, rose-pink, and gray options were grouped in the listing.
+- Limits: no product test, raw star counts, shopper-poll distributions, summary-subset size, option-level split, independent technical or safety testing, clinical endpoint, warranty or durability record, or individual-review reproduction.
+
 ## Rejuran Healer Turnover Ampoule Dual Effect: What 15,513 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rejuran-healer-turnover-ampoule-dual-effect.html
