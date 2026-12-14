@@ -2,18 +2,6 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
-## Torriden DIVE-IN For Men All-in-One: What 4,819 Review Signals Show (2026)
-
-- URL: https://seong918.github.io/beauty_blog/posts/torriden-dive-in-for-men-low-molecular-hyaluronic-acid-all-in-one.html
-- Published: 2026-12-13
-- Summary: Torriden DIVE-IN For Men All-in-One analysis: 4.9 stars from 4,819 Olive Young Korea review records, skincare rank 22, star shares, shopper polls, offer context, and strict evidence limits.
-- Rating: 4.9 / 5 from 4,819 reviews (displayed 5★ 90% · 4★ 8% · 3★ 1% · 2★ 0% · 1★ 0%; rounded rows total 99%)
-- Skin-type poll: combination 51% · dry 39% · oily 10%
-- Concern poll: moisture 70% · soothing 27% · wrinkle / brightening 3%
-- Irritation poll: gentle 74% · ordinary 23% · felt irritation 2% (rounded rows total 99%)
-- Offer context: skincare sales rank 22; 200 g all-in-one awards configuration; ₩24,000 reference price and promotional price beginning at ₩14,900 at capture.
-- Limits: no product test, raw star counts, poll denominators, option-level split, controlled hydration, soothing, barrier, wrinkle, brightening, routine-replacement, or post-shave endpoint, formula or molecular-weight audit, sensory test, or individual-review reproduction.
-
 ## Rejuran Healer Turnover Ampoule Dual Effect: What 15,513 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rejuran-healer-turnover-ampoule-dual-effect.html
