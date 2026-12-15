@@ -2,6 +2,19 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Anua Barrier Reboot Daily Moisturizer: What 63 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/anua-barrier-reboot-daily-moisturizer.html
+- Published: 2026-12-15
+- Summary: Anua Barrier Reboot Daily Moisturizer analysis: 4.9 stars from 63 Olive Young Korea review records, skincare rank 16, star shares, shopper polls, offer context, and strict small-sample limits.
+- Rating: 4.9 / 5 from 63 reviews (displayed 5★ 87% · 4★ 11% · 3★ 2% · 2★ 0% · 1★ 0%; rounded rows total 100%)
+- Skin-type poll: dry 49% · combination 46% · oily 5%
+- Concern poll: moisture 87% · soothing 13% · wrinkle / brightening 0%
+- Irritation poll: gentle 89% · ordinary 10% · felt irritation 2% (displayed rows total 101% after rounding)
+- Anonymous aggregate themes: no stable retailer-generated aggregate-theme summary was exposed or used.
+- Offer context: skincare sales rank 16; 100 ml moisturizer; ₩33,000 reference price and ₩27,900 promotional price at capture.
+- Limits: small 63-record base; no product test, raw star counts, poll denominators, verified-buyer census, formula audit, controlled hydration or barrier endpoint, sensory test, or individual-review reproduction.
+
 ## Rejuran Healer Turnover Ampoule Dual Effect: What 15,513 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rejuran-healer-turnover-ampoule-dual-effect.html
