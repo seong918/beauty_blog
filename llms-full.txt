@@ -2,6 +2,17 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## BIOHEAL BOH Probioderm 3D Lifting Skincare Set: What 4,588 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/bioheal-boh-probioderm-3d-lifting-skincare-set.html
+- Published: 2026-12-16
+- Summary: BIOHEAL BOH Probioderm 3D Lifting Skincare Set analysis: 4.9 stars from 4,588 Olive Young Korea review records, skincare rank 27, star shares, anonymous aggregate themes, and evidence limits.
+- Rating: 4.9 / 5 from 4,588 reviews (displayed 5★ 91% · 4★ 7% · 3★ 2% · 2★ 0% · 1★ 0%; rounded rows total 100%)
+- Shopper polls: no usable skin-type, concern, or irritation distribution was exposed.
+- Anonymous aggregate themes: 96% positive classification in an undisclosed recent subset; broad themes concerned moisture or firmer-feeling impressions, gift-set presentation, and quick absorption or smooth application.
+- Offer context: skincare sales rank 27; two-piece and three-piece set options; ₩54,000 reference price and promotional price beginning at ₩37,800 at capture.
+- Limits: no product test, raw star counts, option-level rating split, shopper-poll distribution, verified-buyer census, summary-subset size, formula audit, controlled lifting, elasticity, wrinkle, hydration, barrier, or makeup endpoint, sensory test, or individual-review reproduction.
+
 ## Anua Barrier Reboot Daily Moisturizer: What 63 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-barrier-reboot-daily-moisturizer.html
