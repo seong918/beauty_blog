@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Brand-neutral liquid toner format illustration</title>
+  <desc id="desc">An abstract code-drawn illustration of translucent toner ripples, droplets, a blank mist-bottle silhouette, and cotton-pad circles. It does not depict the TONYMOLY product or a tested sample.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7efe7"/><stop offset="1" stop-color="#e3ece6"/></linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".82"/><stop offset="1" stop-color="#c8dcd2" stop-opacity=".66"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="40" fill="url(#bg)"/>
+  <path d="M0 516c151-63 273-71 405-20 153 59 274 50 422-21 135-65 240-59 373-5v330H0z" fill="url(#liquid)"/>
+  <path d="M0 586c168-58 290-40 423 13 137 55 276 52 422-14 133-60 239-53 355-14" fill="none" stroke="#b9d0c4" stroke-width="18" opacity=".72"/>
+  <g transform="translate(705 137)">
+    <rect x="122" y="62" width="176" height="362" rx="48" fill="#fdfcf9" stroke="#cab7a8" stroke-width="8"/>
+    <rect x="170" y="16" width="80" height="65" rx="16" fill="#d5c2b3"/>
+    <path d="M250 35h78c28 0 51 16 62 39" fill="none" stroke="#8e7769" stroke-width="13" stroke-linecap="round"/>
+    <path d="M390 74h70" fill="none" stroke="#8e7769" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="432" cy="115" r="9" fill="#9fbeb0"/>
+    <circle cx="467" cy="135" r="7" fill="#9fbeb0" opacity=".75"/>
+    <rect x="154" y="205" width="112" height="76" rx="18" fill="#e7efe9"/>
+  </g>
+  <g transform="translate(152 182)" fill="#fff" stroke="#d5c8bc" stroke-width="7">
+    <circle cx="160" cy="180" r="126"/>
+    <circle cx="287" cy="245" r="126"/>
+    <circle cx="160" cy="180" r="88" fill="none" stroke="#ece2d9" stroke-width="4"/>
+    <circle cx="287" cy="245" r="88" fill="none" stroke="#ece2d9" stroke-width="4"/>
+  </g>
+  <g fill="#afcbbd" opacity=".8"><circle cx="535" cy="183" r="22"/><circle cx="581" cy="249" r="14"/><circle cx="535" cy="310" r="10"/></g>
+  <text x="72" y="91" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#6f584b" letter-spacing="2">GENERIC TONER FORMAT</text>
+  <text x="72" y="735" font-family="Arial, sans-serif" font-size="22" fill="#6d6964">Abstract liquid, mist-bottle, and cotton-pad forms · not product photography or sensory evidence</text>
+</svg>

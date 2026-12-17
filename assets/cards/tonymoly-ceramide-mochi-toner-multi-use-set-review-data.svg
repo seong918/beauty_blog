@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">TONYMOLY Ceramide Mochi Toner review data</title>
+  <desc id="desc">Aggregate Olive Young Korea data captured December 17, 2026: skincare sales rank 39, rating 4.8 from 2,570 review records, 88 percent five-star, 53 percent combination skin, 82 percent moisture concern, and 76 percent gentle response.</desc>
+  <rect width="1200" height="630" rx="36" fill="#fbf7f1"/>
+  <circle cx="1070" cy="92" r="118" fill="#e8d6c4" opacity=".58"/>
+  <circle cx="1100" cy="540" r="160" fill="#dce7e0" opacity=".68"/>
+  <text x="72" y="88" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#765846" letter-spacing="2">RETAILER-DISPLAYED AGGREGATES</text>
+  <text x="72" y="145" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#322d29">TONYMOLY Ceramide Mochi Toner</text>
+  <text x="72" y="184" font-family="Arial, sans-serif" font-size="23" fill="#716860">Captured 2026-12-17 KST · whole-number interface shares</text>
+  <g transform="translate(72 232)">
+    <rect width="318" height="154" rx="22" fill="#fff" stroke="#e2d6cc" stroke-width="2"/>
+    <text x="25" y="43" font-family="Arial, sans-serif" font-size="19" fill="#7d736d">SKINCARE SALES RANK</text>
+    <text x="25" y="112" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#a66f52">#39</text>
+  </g>
+  <g transform="translate(418 232)">
+    <rect width="318" height="154" rx="22" fill="#fff" stroke="#e2d6cc" stroke-width="2"/>
+    <text x="25" y="43" font-family="Arial, sans-serif" font-size="19" fill="#7d736d">AGGREGATE RATING</text>
+    <text x="25" y="112" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#a66f52">4.8 / 5</text>
+  </g>
+  <g transform="translate(764 232)">
+    <rect width="364" height="154" rx="22" fill="#fff" stroke="#e2d6cc" stroke-width="2"/>
+    <text x="25" y="43" font-family="Arial, sans-serif" font-size="19" fill="#7d736d">LINKED REVIEW RECORDS</text>
+    <text x="25" y="112" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#a66f52">2,570</text>
+  </g>
+  <g transform="translate(72 418)">
+    <rect width="1056" height="142" rx="22" fill="#3d4a43"/>
+    <text x="28" y="42" font-family="Arial, sans-serif" font-size="18" fill="#d8e3dc">DISPLAYED LEADING SHARES</text>
+    <text x="28" y="96" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">88% five-star</text>
+    <text x="304" y="96" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">53% combination</text>
+    <text x="645" y="96" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">82% moisture</text>
+    <text x="886" y="96" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">76% gentle</text>
+  </g>
+  <text x="72" y="603" font-family="Arial, sans-serif" font-size="17" fill="#716860">Retail signals, not clinical outcomes or guaranteed product fit.</text>
+</svg>
