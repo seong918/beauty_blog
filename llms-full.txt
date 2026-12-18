@@ -2,6 +2,19 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## COSNORI Panthenol Barrier Ampoule 10: What 1,654 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/cosnori-panthenol-barrier-ampoule-10.html
+- Published: 2026-12-18
+- Summary: COSNORI Panthenol Barrier Ampoule 10 analysis: 4.9 stars from 1,654 Olive Young Korea review records, skincare rank 20, star shares, shopper polls, offer context, and evidence limits.
+- Rating: 4.9 / 5 from 1,654 reviews (displayed 5★ 89% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 0%; rounded rows total 99%)
+- Skin-type poll: dry 64% · combination 28% · oily 8%
+- Concern poll: moisture 91% · soothing 8% · wrinkle / brightening 1%
+- Irritation poll: gentle 97% · ordinary 3% · felt irritation 1% (displayed rows total 101% after rounding)
+- Anonymous aggregate themes: no stable retailer-generated aggregate-theme summary was exposed or used.
+- Offer context: skincare sales rank 20; 50 ml ampoule with a 30 ml emulsion addition; ₩24,000 reference price and ₩14,900 promotional price at capture.
+- Limits: no product test, raw star counts, poll denominators, verified-buyer census, formula audit, interpretation of “10,” panthenol concentration verification, controlled hydration or barrier endpoint, sensory test, or individual-review reproduction.
+
 ## TONYMOLY Ceramide Mochi Toner: What 2,570 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/tonymoly-ceramide-mochi-toner-multi-use-set.html
