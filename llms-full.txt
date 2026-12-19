@@ -2,6 +2,19 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## S.NATURE Aqua Squalane Mist: What 2,160 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-mist.html
+- Published: 2026-12-19
+- Summary: S.NATURE Aqua Squalane Mist analysis: 4.8 stars from 2,160 Olive Young Korea review records, skincare rank 34, star shares, shopper polls, anonymous themes, and evidence limits.
+- Rating: 4.8 / 5 from 2,160 reviews (displayed 5★ 84% · 4★ 11% · 3★ 3% · 2★ 0% · 1★ 1%; rounded rows total 99%)
+- Skin-type poll: dry 45% · combination 45% · oily 10%
+- Concern poll: moisture 74% · soothing 26% · wrinkle / brightening 0%
+- Irritation poll: gentle 72% · ordinary 26% · felt irritation 2%
+- Anonymous aggregate themes: 84% positive classification in an undisclosed recent subset; broad themes concerned moisture or reduced tight-feeling impressions, makeup-adherence impressions, and mild-feeling use.
+- Offer context: skincare sales rank 34; 100 ml mist; ₩27,000 reference price and ₩9,490 promotional price at capture.
+- Limits: no product test, raw star counts, poll denominators, summary-subset size, verified-buyer census, formula audit, squalane concentration verification, controlled hydration, glow, elasticity, soothing, or makeup endpoint, spray test, sensory test, or individual-review reproduction.
+
 ## COSNORI Panthenol Barrier Ampoule 10: What 1,654 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/cosnori-panthenol-barrier-ampoule-10.html
