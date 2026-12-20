@@ -2,6 +2,19 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## BIOHEAL BOH Panthecell Repair Cica Cream Mist: What 10,328 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/bioheal-boh-panthecell-repair-cica-cream-mist.html
+- Published: 2026-12-20
+- Summary: BIOHEAL BOH Panthecell Repair Cica Cream Mist analysis: 4.8 stars from 10,328 Olive Young Korea review records, skincare rank 49, star shares, shopper polls, anonymous themes, and evidence limits.
+- Rating: 4.8 / 5 from 10,328 reviews (displayed 5★ 86% · 4★ 9% · 3★ 3% · 2★ 1% · 1★ 0%; rounded rows total 99%)
+- Skin-type poll: dry 53% · combination 42% · oily 5%
+- Concern poll: moisture 72% · soothing 27% · wrinkle / brightening 1%
+- Irritation poll: gentle 75% · ordinary 24% · felt irritation 1%
+- Anonymous aggregate themes: 91% positive classification in an undisclosed recent subset; broad machine-grouped themes concerned moisture-retention impressions, comfort or barrier-care language, and spray-pattern or makeup-use impressions.
+- Offer context: skincare sales rank 49; multiple cream-mist configurations; ₩25,200 reference price and promotional pricing beginning at ₩22,900 at capture.
+- Limits: no product test, raw star counts, poll denominators, summary-subset size, verified-buyer census, formula audit, panthenol or centella-related concentration verification, controlled hydration, soothing, barrier-repair, wrinkle, or brightening endpoint, spray test, sensory test, or individual-review reproduction.
+
 ## S.NATURE Aqua Squalane Mist: What 2,160 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-mist.html
