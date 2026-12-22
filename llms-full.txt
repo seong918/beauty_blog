@@ -2,19 +2,6 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
-## BIOHEAL BOH Probioderm 3D Lifting Skincare 3-Piece Set: What 6,713 Review Signals Show (2026)
-
-- URL: https://seong918.github.io/beauty_blog/posts/bioheal-boh-probioderm-3d-lifting-skincare-3-piece-set.html
-- Published: 2026-12-21
-- Summary: BIOHEAL BOH Probioderm 3D Lifting Skincare 3-Piece Set analysis: 4.9 stars from 6,713 retail review records, skincare rank 15, star shares, shopper polls, anonymous themes, and evidence limits.
-- Rating: 4.9 / 5 from 6,713 reviews (displayed 5★ 92% · 4★ 7% · 3★ 1% · 2★ 0% · 1★ 0%)
-- Skin-type poll: dry 54% · combination 42% · oily 3% (displayed rows total 99% after rounding)
-- Concern poll: moisture 60% · soothing 21% · wrinkle / brightening 19%
-- Irritation poll: gentle 68% · ordinary 30% · felt irritation 2%
-- Anonymous aggregate themes: 97% positive classification in an undisclosed recent subset; broad themes concerned gift-set presentation, moisture or firmer-feeling impressions, and value during promotions.
-- Offer context: skincare sales rank 15; toner, emulsion, and cream set; ₩93,000 reference price and ₩62,900 promotional price at capture.
-- Limits: no product test, raw star counts, poll denominators, summary-subset size, option-level rating split, formula audit, controlled lifting, elasticity, wrinkle, hydration, barrier, soothing, or brightening endpoint, sensory test, or individual-review reproduction.
-
 ## S.NATURE Aqua Squalane Mist: What 2,160 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-mist.html
