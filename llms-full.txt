@@ -2,6 +2,19 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## BANILA CO Skin Barrier Cera PDRN Brew Essence in Lotion: What 171 Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/banila-co-skin-barrier-cera-pdrn-brew-essence-in-lotion.html
+- Published: 2026-12-22
+- Summary: BANILA CO Skin Barrier Cera PDRN Brew Essence in Lotion analysis: 5.0 stars from 171 Olive Young Korea review records, skincare rank 17, star shares, shopper polls, offer context, and evidence limits.
+- Rating: 5.0 / 5 from 171 reviews (displayed 5★ 97% · 4★ 3% · 3★ 0% · 2★ 0% · 1★ 0%; rounded rows total 100%)
+- Skin-type poll: combination 53% · dry 40% · oily 7%
+- Concern poll: moisture 84% · soothing 14% · wrinkle / brightening 2%
+- Irritation poll: gentle 79% · ordinary 20% · felt irritation 1%
+- Anonymous aggregate themes: no stable retailer-generated aggregate-theme summary was exposed or used.
+- Offer context: skincare sales rank 17; 200 ml essence-in-lotion listing; ₩27,000 reference price and ₩16,900 promotional price at capture.
+- Limits: no product test, raw star counts, poll denominators, verified-buyer census, formula audit, ingredient or concentration verification, controlled hydration, barrier, soothing, wrinkle, brightening, or makeup endpoint, sensory test, or individual-review reproduction.
+
 ## S.NATURE Aqua Squalane Mist: What 2,160 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-mist.html
