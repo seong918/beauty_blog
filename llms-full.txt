@@ -1,25 +1,12 @@
 # The K-Beauty Data Desk — full fact digest
 
-> Captured aggregate K-beauty review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured K-beauty retail aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
-
-## Avène Hydrance Moisturizing Essence-in-Lotion: What 14,180 Review Signals Show (2026)
-
-- URL: https://seong918.github.io/beauty_blog/posts/avene-hydrance-moisturizing-essence-in-lotion.html
-- Published: 2026-12-23
-- Summary: Avène Hydrance Moisturizing Essence-in-Lotion analysis: 4.8 stars from 14,180 K-beauty retail review records, skincare rank 14, star shares, shopper polls, and evidence limits.
-- Rating: 4.8 / 5 from 14,180 reviews (displayed 5★ 86% · 4★ 11% · 3★ 3% · 2★ 0% · 1★ 0%; rounded rows total 100%)
-- Skin-type poll: combination 51% · dry 44% · oily 6% (displayed rows total 101% after rounding)
-- Concern poll: moisture 79% · soothing 20% · wrinkle / brightening 1%
-- Irritation poll: gentle 73% · ordinary 25% · felt irritation 2%
-- Anonymous aggregate themes: no stable retailer-generated aggregate-theme summary was exposed or used.
-- Offer context: skincare sales rank 14; 200 ml essence-in-lotion plan; ₩32,000 reference price and ₩18,900 promotional price at capture.
-- Limits: no product test, raw star counts, poll denominators, verified-buyer census, formula audit, ingredient concentration verification, controlled hydration, barrier, soothing, wrinkle, brightening, or tolerance endpoint, texture or fragrance test, or individual-review reproduction.
+> Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
 ## S.NATURE Aqua Squalane Mist: What 2,160 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-mist.html
 - Published: 2026-12-19
-- Summary: S.NATURE Aqua Squalane Mist analysis: 4.8 stars from 2,160 K-beauty retail review records, skincare rank 34, star shares, shopper polls, anonymous themes, and evidence limits.
+- Summary: S.NATURE Aqua Squalane Mist analysis: 4.8 stars from 2,160 Olive Young Korea review records, skincare rank 34, star shares, shopper polls, anonymous themes, and evidence limits.
 - Rating: 4.8 / 5 from 2,160 reviews (displayed 5★ 84% · 4★ 11% · 3★ 3% · 2★ 0% · 1★ 1%; rounded rows total 99%)
 - Skin-type poll: dry 45% · combination 45% · oily 10%
 - Concern poll: moisture 74% · soothing 26% · wrinkle / brightening 0%
@@ -32,7 +19,7 @@
 
 - URL: https://seong918.github.io/beauty_blog/posts/cosnori-panthenol-barrier-ampoule-10.html
 - Published: 2026-12-18
-- Summary: COSNORI Panthenol Barrier Ampoule 10 analysis: 4.9 stars from 1,654 K-beauty retail review records, skincare rank 20, star shares, shopper polls, offer context, and evidence limits.
+- Summary: COSNORI Panthenol Barrier Ampoule 10 analysis: 4.9 stars from 1,654 Olive Young Korea review records, skincare rank 20, star shares, shopper polls, offer context, and evidence limits.
 - Rating: 4.9 / 5 from 1,654 reviews (displayed 5★ 89% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 0%; rounded rows total 99%)
 - Skin-type poll: dry 64% · combination 28% · oily 8%
 - Concern poll: moisture 91% · soothing 8% · wrinkle / brightening 1%
@@ -45,7 +32,7 @@
 
 - URL: https://seong918.github.io/beauty_blog/posts/tonymoly-ceramide-mochi-toner-multi-use-set.html
 - Published: 2026-12-17
-- Summary: TONYMOLY Ceramide Mochi Toner analysis: 4.8 stars from 2,570 K-beauty retail review records, skincare rank 39, star shares, shopper polls, offer context, and evidence limits.
+- Summary: TONYMOLY Ceramide Mochi Toner analysis: 4.8 stars from 2,570 Olive Young Korea review records, skincare rank 39, star shares, shopper polls, offer context, and evidence limits.
 - Rating: 4.8 / 5 from 2,570 reviews (displayed 5★ 88% · 4★ 8% · 3★ 2% · 2★ 1% · 1★ 0%; rounded rows total 99%)
 - Skin-type poll: combination 53% · dry 42% · oily 5%
 - Concern poll: moisture 82% · soothing 15% · wrinkle / brightening 3%
@@ -58,7 +45,7 @@
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-barrier-reboot-daily-moisturizer.html
 - Published: 2026-12-15
-- Summary: Anua Barrier Reboot Daily Moisturizer analysis: 4.9 stars from 63 K-beauty retail review records, skincare rank 16, star shares, shopper polls, offer context, and strict small-sample limits.
+- Summary: Anua Barrier Reboot Daily Moisturizer analysis: 4.9 stars from 63 Olive Young Korea review records, skincare rank 16, star shares, shopper polls, offer context, and strict small-sample limits.
 - Rating: 4.9 / 5 from 63 reviews (displayed 5★ 87% · 4★ 11% · 3★ 2% · 2★ 0% · 1★ 0%; rounded rows total 100%)
 - Skin-type poll: dry 49% · combination 46% · oily 5%
 - Concern poll: moisture 87% · soothing 13% · wrinkle / brightening 0%
@@ -71,7 +58,7 @@
 
 - URL: https://seong918.github.io/beauty_blog/posts/rejuran-healer-turnover-ampoule-dual-effect.html
 - Published: 2026-12-11
-- Summary: Rejuran Healer Turnover Ampoule Dual Effect analysis: 4.9 stars from 15,513 K-beauty retail review records, skincare rank 13, star shares, shopper polls, anonymous themes, and evidence limits.
+- Summary: Rejuran Healer Turnover Ampoule Dual Effect analysis: 4.9 stars from 15,513 Olive Young Korea review records, skincare rank 13, star shares, shopper polls, anonymous themes, and evidence limits.
 - Rating: 4.9 / 5 from 15,513 reviews (displayed 5★ 90% · 4★ 7% · 3★ 2% · 2★ 0% · 1★ 0%; rounded rows total 99%)
 - Skin-type poll: combination 54% · dry 41% · oily 5%
 - Concern poll: moisture 48% · wrinkle / brightening 33% · soothing 19%
@@ -84,7 +71,7 @@
 
 - URL: https://seong918.github.io/beauty_blog/posts/tom-the-glow-signature.html
 - Published: 2026-12-10
-- Summary: TOM The Glow Signature analysis: 4.6 stars from 305 K-beauty retail review records, skincare rank 7, star shares, device context, and strict evidence limits.
+- Summary: TOM The Glow Signature analysis: 4.6 stars from 305 Olive Young Korea review records, skincare rank 7, star shares, device context, and strict evidence limits.
 - Rating: 4.6 / 5 from 305 reviews (displayed 5★ 76% · 4★ 16% · 3★ 4% · 2★ 1% · 1★ 3%; rounded rows total 100%)
 - Shopper polls: no usable skin-type, concern, or irritation distribution was exposed.
 - Anonymous aggregate themes: no stable retailer-generated aggregate-theme summary was exposed or used.
@@ -95,7 +82,7 @@
 
 - URL: https://seong918.github.io/beauty_blog/posts/favorite-daily-cream-toner.html
 - Published: 2026-12-09
-- Summary: Favorite Daily Cream Toner analysis: 5.0 stars from 1,422 K-beauty retail review records, skincare rank 11, star shares, shopper polls, anonymous themes, and evidence limits.
+- Summary: Favorite Daily Cream Toner analysis: 5.0 stars from 1,422 Olive Young Korea review records, skincare rank 11, star shares, shopper polls, anonymous themes, and evidence limits.
 - Rating: 5.0 / 5 from 1,422 reviews (displayed 5★ 100% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%; rounded rows)
 - Skin-type poll: dry 53% · combination 41% · oily 6%
 - Concern poll: moisture 91% · soothing 7% · wrinkle / brightening 2%
@@ -107,7 +94,7 @@
 
 - URL: https://seong918.github.io/beauty_blog/posts/sungboon-editor-green-tomato-nmn-pore-lifting-ampoule.html
 - Published: 2026-12-05
-- Summary: Sungboon Editor Green Tomato NMN Pore Lifting Ampoule analysis: 4.7 stars from 4,122 K-beauty retail review records, skincare rank 55, star shares, shopper polls, anonymous themes, and evidence limits.
+- Summary: Sungboon Editor Green Tomato NMN Pore Lifting Ampoule analysis: 4.7 stars from 4,122 Olive Young Korea review records, skincare rank 55, star shares, shopper polls, anonymous themes, and evidence limits.
 - Rating: 4.7 / 5 from 4,122 reviews (5★ 82% · 4★ 11% · 3★ 5% · 2★ 1% · 1★ 0%; displayed rows total 99% after rounding)
 - Skin-type poll: combination 63% · dry 25% · oily 12%
 - Concern poll: soothing 43% · moisture 38% · wrinkle / brightening 19%
@@ -119,7 +106,7 @@
 
 - URL: https://seong918.github.io/beauty_blog/posts/medicube-pdrn-pink-collagen-capsule-cream.html
 - Published: 2026-12-04
-- Summary: Medicube PDRN Pink Collagen Capsule Cream analysis: 4.8 stars from 3,028 K-beauty retail review records, skincare rank 62, star shares, shopper polls, anonymous themes, and evidence limits.
+- Summary: Medicube PDRN Pink Collagen Capsule Cream analysis: 4.8 stars from 3,028 Olive Young Korea review records, skincare rank 62, star shares, shopper polls, anonymous themes, and evidence limits.
 - Rating: 4.8 / 5 from 3,028 reviews (5★ 84% · 4★ 10% · 3★ 4% · 2★ 1% · 1★ 1%)
 - Skin-type poll: dry 51% · combination 45% · oily 5% (displayed rows total 101% after rounding)
 - Concern poll: moisture 66% · soothing 19% · wrinkle / brightening 15%
@@ -139,11 +126,11 @@
 - Anonymous aggregate themes: 98% positive classification in an undisclosed recent subset; broad themes concerned makeup preparation impressions, a light or quick-finishing feel, and moisture or glow impressions.
 - Limits: no product test, raw star counts, poll denominators, summary-subset size, controlled makeup endpoint, formula audit, or individual-review reproduction.
 
-## Cefolab Biogenic Essence Blended Formula 50%: What 3,600 K-Beauty Review Signals Show (2026)
+## Cefolab Biogenic Essence Blended Formula 50%: What 3,600 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/cefolab-biogenic-essence-blended-formula-50.html
 - Published: 2026-12-02
-- Summary: Cefolab Biogenic Essence Blended Formula 50% analysis: 4.9 stars from 3,600 K-beauty retail review records, skincare rank 38, star shares, shopper polls, anonymous themes, and evidence limits.
+- Summary: Cefolab Biogenic Essence Blended Formula 50% analysis: 4.9 stars from 3,600 Olive Young Korea review records, skincare rank 38, star shares, shopper polls, anonymous themes, and evidence limits.
 - Rating: 4.9 / 5 from 3,600 reviews (5★ 90% · 4★ 6% · 3★ 2% · 2★ 1% · 1★ 1%)
 - Skin-type poll: combination 57% · dry 37% · oily 6%
 - Concern poll: moisture 62% · soothing 31% · wrinkle / brightening 7%
@@ -151,11 +138,11 @@
 - Anonymous aggregate themes: 92% positive classification in an undisclosed recent subset; broad themes concerned use before later routine or makeup steps, quick absorption with moisture impressions, and mild-feeling use. No individual review was copied or translated.
 - Limits: retailer-displayed rounded aggregates; linked 100 ml and 30 ml options; undisclosed poll and summary denominators; “50%” retained as unverified listing language; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, raw star counts, sensory test, or universal suitability claim.
 
-## Dr.Different CEQ Antioxidant Serum: What 3,167 K-Beauty Review Signals Show (2026)
+## Dr.Different CEQ Antioxidant Serum: What 3,167 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dr-different-ceq-antioxidant-serum.html
 - Published: 2026-11-30
-- Summary: Dr.Different CEQ Antioxidant Serum analysis: 4.8 stars from 3,167 K-beauty retail review records, skincare rank 60, star shares, shopper polls, anonymous themes, and evidence limits.
+- Summary: Dr.Different CEQ Antioxidant Serum analysis: 4.8 stars from 3,167 Olive Young Korea review records, skincare rank 60, star shares, shopper polls, anonymous themes, and evidence limits.
 - Rating: 4.8 / 5 from 3,167 reviews (5★ 89% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 0%; displayed rows total 99% after rounding)
 - Skin-type poll: combination 53% · dry 39% · oily 8%
 - Concern poll: wrinkle / brightening 56% · moisture 30% · soothing 15% (displayed rows total 101% after rounding)
@@ -163,11 +150,11 @@
 - Anonymous aggregate themes: 91% positive classification in an undisclosed recent subset; broad themes concerned perceived tone or appearance, absorption or finish, and general skin-condition impressions. No individual review was copied or translated.
 - Limits: retailer-displayed rounded aggregates; 15 ml listing with single- and double-unit options plus related earlier listings; undisclosed poll and summary denominators; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, raw star counts, sensory test, or universal suitability claim.
 
-## Round Lab 1025 Dokdo Toner: What 40,483 K-Beauty Review Signals Show (2026)
+## Round Lab 1025 Dokdo Toner: What 40,483 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/round-lab-1025-dokdo-toner.html
 - Published: 2026-11-29
-- Summary: Round Lab 1025 Dokdo Toner analysis: 4.8 stars from 40,483 K-beauty retail review records, skincare rank 21, star shares, shopper polls, and evidence limits.
+- Summary: Round Lab 1025 Dokdo Toner analysis: 4.8 stars from 40,483 Olive Young Korea review records, skincare rank 21, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 40,483 reviews (5★ 84% · 4★ 12% · 3★ 3% · 2★ 0% · 1★ 0%; displayed rows total 99% after rounding)
 - Skin-type poll: combination 64% · oily 27% · dry 9%
 - Concern poll: moisture 55% · soothing 45% · wrinkle / brightening 0%
@@ -175,11 +162,11 @@
 - Anonymous aggregate themes: no stable retailer-generated theme summary was used; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; promotional 500 ml award plan with 200 ml toner and 20 ml serum additions; undisclosed poll denominators; linked records may cover related configurations; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, raw star counts, sensory test, or universal suitability claim.
 
-## Anua PDRN Hyaluronic Acid 100 Moisture Cream: What 9,704 K-Beauty Review Signals Show (2026)
+## Anua PDRN Hyaluronic Acid 100 Moisture Cream: What 9,704 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-pdrn-hyaluronic-acid-100-moisture-cream.html
 - Published: 2026-11-28
-- Summary: Anua PDRN Hyaluronic Acid 100 Moisture Cream analysis: 4.8 stars from 9,704 K-beauty retail review records, skincare rank 2, star shares, shopper polls, anonymous themes, and evidence limits.
+- Summary: Anua PDRN Hyaluronic Acid 100 Moisture Cream analysis: 4.8 stars from 9,704 Olive Young Korea review records, skincare rank 2, star shares, shopper polls, anonymous themes, and evidence limits.
 - Rating: 4.8 / 5 from 9,704 reviews (5★ 86% · 4★ 10% · 3★ 3% · 2★ 1% · 1★ 1%; displayed rows total 101% after rounding)
 - Skin-type poll: combination 48% · dry 45% · oily 7%
 - Concern poll: moisture 70% · soothing 25% · wrinkle / brightening 5%
@@ -187,11 +174,11 @@
 - Anonymous aggregate themes: the retailer labeled 91% of an undisclosed recent-review subset positive and grouped broad themes around moisture or relief from a tight feeling, makeup adhesion, and the convenience or hygiene of the pointed tube opening.
 - Limits: retailer-displayed aggregates; undisclosed poll denominators and recent-review subset; rounded shares; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, PDRN or hyaluronic-acid identity or concentration, raw star counts, sensory test, or universal suitability claim.
 
-## Purcell Pixelbiome Cera Capsule Intensive Moisturizing Cream: What 159 K-Beauty Review Signals Show (2026)
+## Purcell Pixelbiome Cera Capsule Intensive Moisturizing Cream: What 159 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/purcell-pixelbiome-cera-capsule-intensive-moisturizing-cream.html
 - Published: 2026-11-27
-- Summary: Purcell Pixelbiome Cera Capsule Intensive Moisturizing Cream analysis: 5.0 stars from 159 K-beauty retail review records, skincare rank 42, star shares, shopper polls, and strict small-sample limits.
+- Summary: Purcell Pixelbiome Cera Capsule Intensive Moisturizing Cream analysis: 5.0 stars from 159 Olive Young Korea review records, skincare rank 42, star shares, shopper polls, and strict small-sample limits.
 - Rating: 5.0 / 5 from 159 reviews (5★ 100% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 83% · combination 16% · oily 1%
 - Concern poll: moisture 94% · soothing 4% · wrinkle / brightening 2%
@@ -199,11 +186,11 @@
 - Anonymous aggregate themes: no stable retailer-generated theme summary was exposed during capture, so no themes were inferred from individual reviews.
 - Limits: retailer-displayed aggregates; small 159-record base; new 80 mL listing at ₩29,000 during capture; undisclosed poll denominators; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ceramide identity or concentration, capsule-performance test, raw star counts, sensory test, or universal suitability claim.
 
-## Laniz Retencial Cream: What 293 K-Beauty Review Signals Show (2026)
+## Laniz Retencial Cream: What 293 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/laniz-retencial-cream.html
 - Published: 2026-11-26
-- Summary: Laniz Retencial Cream analysis: 5.0 stars from 293 K-beauty retail review records, skincare rank 30, star shares, shopper polls, and small-sample limits.
+- Summary: Laniz Retencial Cream analysis: 5.0 stars from 293 Olive Young Korea review records, skincare rank 30, star shares, shopper polls, and small-sample limits.
 - Rating: 5.0 / 5 from 293 reviews (5★ 97% · 4★ 2% · 3★ 0% · 2★ 0% · 1★ 0%; displayed rows total 99% after rounding)
 - Skin-type poll: dry 55% · combination 39% · oily 5% (displayed rows total 99% after rounding)
 - Concern poll: moisture 71% · soothing 23% · wrinkle / brightening 5% (displayed rows total 99% after rounding)
@@ -211,11 +198,11 @@
 - Anonymous aggregate themes: no stable retailer-generated theme summary was exposed during capture, so no themes were inferred from individual reviews.
 - Limits: retailer-displayed rounded aggregates; relatively small 293-record base; promotional 80 ml cream with same-size light cream gift during capture; undisclosed poll denominators; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, EGF identity or concentration, raw star counts, sensory test, or universal suitability claim.
 
-## Signiq Birch PDRN Hydration Glow Serum: What 1,335 K-Beauty Review Signals Show (2026)
+## Signiq Birch PDRN Hydration Glow Serum: What 1,335 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/signiq-birch-pdrn-hydration-glow-serum.html
 - Published: 2026-11-25
-- Summary: Signiq Birch PDRN Hydration Glow Serum analysis: 5.0 stars from 1,335 K-beauty retail review records, skincare rank 31, star shares, missing-poll limits, and buying checks.
+- Summary: Signiq Birch PDRN Hydration Glow Serum analysis: 5.0 stars from 1,335 Olive Young Korea review records, skincare rank 31, star shares, missing-poll limits, and buying checks.
 - Rating: 5.0 / 5 from 1,335 reviews (5★ 100% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%)
 - Skin-type poll: unavailable; dry, combination, and oily rows each displayed 0%, so no distribution was inferred.
 - Concern poll: unavailable; moisture, soothing, and wrinkle / brightening rows each displayed 0%, so no distribution was inferred.
@@ -223,11 +210,11 @@
 - Anonymous aggregate themes: no stable retailer-generated theme summary was exposed during capture, so no themes were inferred from individual reviews.
 - Limits: retailer-displayed rounded aggregates; promotional 30 ml plan titled with 8 ml serum and 10 ml cream additions; unexplained all-zero shopper polls; linked records may cover related configurations; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient source or concentration, raw star counts, sensory test, or universal suitability claim.
 
-## Zeroid Intensive Lotion: What 3,111 K-Beauty Review Signals Show (2026)
+## Zeroid Intensive Lotion: What 3,111 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/zeroid-intensive-lotion.html
 - Published: 2026-11-24
-- Summary: Zeroid Intensive Lotion analysis: 4.8 stars from 3,111 K-beauty retail review records, skincare rank 18, star shares, shopper polls, and evidence limits.
+- Summary: Zeroid Intensive Lotion analysis: 4.8 stars from 3,111 Olive Young Korea review records, skincare rank 18, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 3,111 reviews (5★ 88% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 1%; displayed rows total 99% after rounding)
 - Skin-type poll: dry 48% · combination 46% · oily 6%
 - Concern poll: moisture 69% · soothing 31% · wrinkle / brightening 1% (displayed rows total 101% after rounding)
@@ -235,11 +222,11 @@
 - Anonymous aggregate themes: no stable retailer-generated theme summary was exposed during capture, so no themes were inferred from individual reviews.
 - Limits: retailer-displayed rounded aggregates; promotional 300 ml plan with keyring; undisclosed poll denominators; linked records may cover related configurations; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, raw star counts, sensory test, or universal suitability claim.
 
-## BIOHEAL BOH Probioderm 3D Lifting Eye & Wrinkle Cream: What 3,241 K-Beauty Review Signals Show (2026)
+## BIOHEAL BOH Probioderm 3D Lifting Eye & Wrinkle Cream: What 3,241 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bioheal-boh-probioderm-3d-lifting-eye-wrinkle-cream.html
 - Published: 2026-11-23
-- Summary: BIOHEAL BOH Probioderm 3D Lifting Eye & Wrinkle Cream analysis: 4.8 stars from 3,241 K-beauty retail review records, skincare rank 8, star shares, shopper polls, aggregate themes, and evidence limits.
+- Summary: BIOHEAL BOH Probioderm 3D Lifting Eye & Wrinkle Cream analysis: 4.8 stars from 3,241 Olive Young Korea review records, skincare rank 8, star shares, shopper polls, aggregate themes, and evidence limits.
 - Rating: 4.8 / 5 from 3,241 reviews (5★ 85% · 4★ 11% · 3★ 3% · 2★ 0% · 1★ 0%; displayed rows total 99% after rounding)
 - Skin-type poll: combination 49% · dry 47% · oily 4%
 - Concern poll: moisture 44% · wrinkle / brightening 35% · soothing 21%
@@ -247,11 +234,11 @@
 - Anonymous aggregate themes: the retailer labeled 94% of an undisclosed recent subset positive and grouped broad themes around moisturization and cream feel, value or double-plan configuration, and mild-feeling eye-area use.
 - Limits: retailer-displayed rounded aggregates and automated themes; promotional 25 ml double plan; undisclosed poll and automated-summary denominators; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, raw star counts, eye-area tolerance test, sensory test, or universal suitability claim.
 
-## Kopher Curipair Melacream: What 8,115 K-Beauty Review Signals Show (2026)
+## Kopher Curipair Melacream: What 8,115 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/kopher-curipair-melacream.html
 - Published: 2026-11-22
-- Summary: Kopher Curipair Melacream analysis: 4.9 stars from 8,115 K-beauty retail review records, skincare rank 10, star shares, shopper polls, aggregate themes, and evidence limits.
+- Summary: Kopher Curipair Melacream analysis: 4.9 stars from 8,115 Olive Young Korea review records, skincare rank 10, star shares, shopper polls, aggregate themes, and evidence limits.
 - Rating: 4.9 / 5 from 8,115 reviews (5★ 97% · 4★ 2% · 3★ 1% · 2★ 0% · 1★ 0%)
 - Skin-type poll: combination 47% · dry 45% · oily 8%
 - Concern poll: moisture 48% · wrinkle / brightening 44% · soothing 8%
@@ -259,11 +246,11 @@
 - Anonymous aggregate themes: the retailer labeled 96% of an undisclosed recent subset positive and grouped broad themes around mild-feeling use, makeup adhesion or pre-makeup compatibility, and tone or glow impressions.
 - Limits: retailer-displayed rounded aggregates and automated themes; promotional 21 ml plus 4 ml addition; undisclosed poll and automated-summary denominators; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, raw star counts, sensory test, or universal suitability claim.
 
-## La Roche-Posay Cicaplast Repair Essence: What 1,246 K-Beauty Review Signals Show (2026)
+## La Roche-Posay Cicaplast Repair Essence: What 1,246 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/la-roche-posay-cicaplast-repair-essence.html
 - Published: 2026-11-21
-- Summary: La Roche-Posay Cicaplast Repair Essence analysis: 4.8 stars from 1,246 K-beauty retail review records, skincare rank 27, star shares, shopper polls, aggregate themes, and evidence limits.
+- Summary: La Roche-Posay Cicaplast Repair Essence analysis: 4.8 stars from 1,246 Olive Young Korea review records, skincare rank 27, star shares, shopper polls, aggregate themes, and evidence limits.
 - Rating: 4.8 / 5 from 1,246 reviews (5★ 86% · 4★ 8% · 3★ 4% · 2★ 0% · 1★ 1%; displayed rows total 99% after rounding)
 - Skin-type poll: combination 53% · dry 39% · oily 8%
 - Concern poll: soothing 57% · moisture 40% · wrinkle / brightening 3%
@@ -271,11 +258,11 @@
 - Anonymous aggregate themes: the retailer labeled 84% of an undisclosed recent subset positive and grouped broad themes around calming or redness impressions, light-feeling application and absorption, and moisture or reduced tight-feeling impressions.
 - Limits: retailer-displayed rounded aggregates and automated themes; promotional 30 ml plus two 7.5 ml additions; undisclosed poll and automated-summary denominators; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, raw star counts, sensory test, or universal suitability claim.
 
-## LANEIGE Cream Skin Cerapeptide Refiner: What 64 K-Beauty Review Signals Show (2026)
+## LANEIGE Cream Skin Cerapeptide Refiner: What 64 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/laneige-cream-skin-cerapeptide-refiner.html
 - Published: 2026-11-20
-- Summary: LANEIGE Cream Skin Cerapeptide Refiner analysis: 4.9 stars from 64 K-beauty retail review records, skincare rank 33, star shares, shopper polls, and small-sample limits.
+- Summary: LANEIGE Cream Skin Cerapeptide Refiner analysis: 4.9 stars from 64 Olive Young Korea review records, skincare rank 33, star shares, shopper polls, and small-sample limits.
 - Rating: 4.9 / 5 from 64 reviews (5★ 89% · 4★ 6% · 3★ 5% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 57% · combination 38% · oily 5%
 - Concern poll: moisture 85% · soothing 12% · wrinkle / brightening 3%
@@ -283,11 +270,11 @@
 - Aggregate themes: no reliable retailer-generated anonymous topic summary was exposed; no individual review text, identity, profile, or image was used.
 - Limits: retailer-displayed rounded aggregates; 64-record small sample; promotional bottle-plus-refill context; undisclosed poll denominators; no product photo, firsthand use, clinical or instrument endpoint, independently verified formula, Cerapeptide identity or concentration, raw star counts, sensory test, or universal suitability claim.
 
-## COSRX The 6 Peptide Skin Booster Serum: What 12,577 K-Beauty Review Signals Show (2026)
+## COSRX The 6 Peptide Skin Booster Serum: What 12,577 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/cosrx-the-6-peptide-skin-booster-serum.html
 - Published: 2026-11-19
-- Summary: COSRX The 6 Peptide Skin Booster Serum analysis: 4.8 stars from 12,577 K-beauty retail review records, skincare rank 25, star shares, shopper polls, aggregate themes, and evidence limits.
+- Summary: COSRX The 6 Peptide Skin Booster Serum analysis: 4.8 stars from 12,577 Olive Young Korea review records, skincare rank 25, star shares, shopper polls, aggregate themes, and evidence limits.
 - Rating: 4.8 / 5 from 12,577 reviews (5★ 87% · 4★ 9% · 3★ 3% · 2★ 0% · 1★ 1%)
 - Skin-type poll: combination 54% · dry 37% · oily 9%
 - Concern poll: hydration 68% · soothing 26% · wrinkle / brightening 5% (rounded shares total 99%)
@@ -295,11 +282,11 @@
 - Aggregate themes: the retailer labeled 91% of an undisclosed recent subset positive and grouped broad themes around use before later routine steps, moisture or reduced tight-feeling impressions, and a light, layerable feel including makeup-preparation context.
 - Limits: retailer-displayed rounded aggregates; promotional double-plan context; undisclosed automated-summary denominator and method; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, peptide identity or concentration, exact poll denominator, raw star counts, absorption test, makeup-wear test, or universal suitability claim.
 
-## numbuzin No.3 Skin Softening Lotion: What 2,208 K-Beauty Review Signals Show (2026)
+## numbuzin No.3 Skin Softening Lotion: What 2,208 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/numbuzin-no-3-skin-softening-lotion.html
 - Published: 2026-11-18
-- Summary: numbuzin No.3 Skin Softening Lotion analysis: 4.9 stars from 2,208 K-beauty retail review records, skincare rank 6, star shares, shopper polls, and evidence limits.
+- Summary: numbuzin No.3 Skin Softening Lotion analysis: 4.9 stars from 2,208 Olive Young Korea review records, skincare rank 6, star shares, shopper polls, and evidence limits.
 - Rating: 4.9 / 5 from 2,208 reviews (5★ 92% · 4★ 6% · 3★ 2% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 58% · combination 34% · oily 7% (rounded shares total 99%)
 - Concern poll: hydration 89% · soothing 7% · wrinkle / brightening 4%
@@ -307,11 +294,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was exposed; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; promotional-set context; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, ingredient concentration, exact poll denominator, raw star counts, makeup-wear test, or universal suitability claim.
 
-## ILLIYOON Multibarrier Facial Repair Cream: What 15 K-Beauty Review Signals Show (2026)
+## ILLIYOON Multibarrier Facial Repair Cream: What 15 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/illiyoon-multibarrier-facial-repair-cream.html
 - Published: 2026-11-17
-- Summary: ILLIYOON Multibarrier Facial Repair Cream analysis: 4.9 stars from 15 K-beauty retail review records, skincare rank 2, star shares, shopper polls, and strict small-sample limits.
+- Summary: ILLIYOON Multibarrier Facial Repair Cream analysis: 4.9 stars from 15 Olive Young Korea review records, skincare rank 2, star shares, shopper polls, and strict small-sample limits.
 - Rating: 4.9 / 5 from 15 reviews (5★ 88% · 4★ 13% · 3★ 0% · 2★ 0% · 1★ 0%; displayed rows total 101% after rounding)
 - Skin-type poll: combination 67% · dry 33% · oily 0%
 - Concern poll: hydration 67% · soothing 33% · wrinkle / brightening 0%
@@ -319,11 +306,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was exposed; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; exceptionally small 15-record base; launch and promotion context; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, ingredient concentration, exact poll denominator, raw star counts, or universal suitability claim.
 
-## Torriden Dive-In Low Molecular Hyaluronic Acid Toner: What 1,882 K-Beauty Review Signals Show (2026)
+## Torriden Dive-In Low Molecular Hyaluronic Acid Toner: What 1,882 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/torriden-dive-in-low-molecular-hyaluronic-acid-toner.html
 - Published: 2026-11-16
-- Summary: Torriden Dive-In Low Molecular Hyaluronic Acid Toner analysis: 4.8 stars from 1,882 K-beauty retail review records, skincare rank 2, star shares, shopper polls, themes, and evidence limits.
+- Summary: Torriden Dive-In Low Molecular Hyaluronic Acid Toner analysis: 4.8 stars from 1,882 Olive Young Korea review records, skincare rank 2, star shares, shopper polls, themes, and evidence limits.
 - Rating: 4.8 / 5 from 1,882 reviews (5★ 88% · 4★ 9% · 3★ 3% · 2★ 0% · 1★ 0%)
 - Skin-type poll: combination 51% · dry 33% · oily 15% (rounded shares total 99%)
 - Concern poll: hydration 66% · soothing 33% · wrinkle / brightening 1%
@@ -331,11 +318,11 @@
 - Anonymous aggregate themes: 91% positive in the retailer's undisclosed recent-summary subset; broad themes concerned mild-feeling use, light hydration without a heavy finish, and large-size versatility or value.
 - Limits: retailer-displayed rounded aggregates and automated themes; bundle-level context; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula, hyaluronic-acid amount or molecular-weight profile, exact poll denominator, raw star counts, or universal suitability claim.
 
-## Celimax The Real Noni Energy Ampoule: What 6,842 K-Beauty Review Signals Show (2026)
+## Celimax The Real Noni Energy Ampoule: What 6,842 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/celimax-the-real-noni-energy-ampoule.html
 - Published: 2026-11-15
-- Summary: Celimax The Real Noni Energy Ampoule analysis: 4.8 stars from 6,842 K-beauty retail review records, skincare rank 13, star shares, shopper polls, and evidence limits.
+- Summary: Celimax The Real Noni Energy Ampoule analysis: 4.8 stars from 6,842 Olive Young Korea review records, skincare rank 13, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 6,842 reviews (5★ 88% · 4★ 9% · 3★ 2% · 2★ 0% · 1★ 0%; displayed rows total 99% after rounding)
 - Skin-type poll: combination 61% · dry 36% · oily 3%
 - Concern poll: soothing 56% · hydration 44% · wrinkle / brightening 0%
@@ -343,11 +330,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was used; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; listing-level bundle context; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula or noni concentration, exact poll denominator, raw star counts, or universal suitability claim.
 
-## Favorite Smooth Cream: What 548 K-Beauty Review Signals Show (2026)
+## Favorite Smooth Cream: What 548 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/favorite-smooth-cream.html
 - Published: 2026-11-14
-- Summary: Favorite Smooth Cream analysis: 5.0 stars from 548 K-beauty retail review records, skincare rank 10, star share, shopper polls, and evidence limits.
+- Summary: Favorite Smooth Cream analysis: 5.0 stars from 548 Olive Young Korea review records, skincare rank 10, star share, shopper polls, and evidence limits.
 - Rating: 5.0 / 5 from 548 reviews (5★ 100%; no other star rows were exposed)
 - Skin-type poll: dry 46% · combination 46% · oily 8%
 - Concern poll: hydration 81% · soothing 12% · wrinkle / brightening 7%
@@ -355,11 +342,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was exposed; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, ingredient concentration, exact poll denominator, raw star counts, or universal suitability claim.
 
-## Bring Green Tea Tree Cica Soothing Toner: What 44,602 K-Beauty Review Signals Show (2026)
+## Bring Green Tea Tree Cica Soothing Toner: What 44,602 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bring-green-tea-tree-cica-soothing-toner.html
 - Published: 2026-11-13
-- Summary: Bring Green Tea Tree Cica Soothing Toner analysis: 4.8 stars from 44,602 K-beauty retail review records, skincare rank 63, star shares, shopper polls, themes, and evidence limits.
+- Summary: Bring Green Tea Tree Cica Soothing Toner analysis: 4.8 stars from 44,602 Olive Young Korea review records, skincare rank 63, star shares, shopper polls, themes, and evidence limits.
 - Rating: 4.8 / 5 from 44,602 reviews (5★ 85% · 4★ 11% · 3★ 3% · 2★ 0% · 1★ 1%)
 - Skin-type poll: combination 53% · oily 31% · dry 16%
 - Concern poll: soothing 77% · hydration 23% · wrinkle / brightening 1% (rounded shares total 101%)
@@ -367,11 +354,11 @@
 - Aggregate themes: 88% recent-positive classification; broad topics were large-size value, soothing impressions, and a light or fresh-feeling use experience. These are automated anonymous aggregate labels, not efficacy findings.
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, ingredient concentration, exact poll denominator, or universal suitability claim.
 
-## Dr.G Red Blemish Clear Hyal Cica Soothing Serum: What 6,603 K-Beauty Review Signals Show (2026)
+## Dr.G Red Blemish Clear Hyal Cica Soothing Serum: What 6,603 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dr-g-red-blemish-clear-hyal-cica-soothing-serum.html
 - Published: 2026-11-12
-- Summary: Dr.G Red Blemish Clear Hyal Cica Soothing Serum analysis: 4.8 stars from 6,603 K-beauty retail review records, skincare rank 15, star shares, shopper polls, and evidence limits.
+- Summary: Dr.G Red Blemish Clear Hyal Cica Soothing Serum analysis: 4.8 stars from 6,603 Olive Young Korea review records, skincare rank 15, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 6,603 reviews (5★ 85% · 4★ 10% · 3★ 3% · 2★ 1% · 1★ 1%)
 - Skin-type poll: combination 51% · dry 27% · oily 22%
 - Concern poll: soothing 65% · hydration 35% · wrinkle / brightening 1% (rounded shares total 101%)
@@ -379,11 +366,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was used; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, proprietary-complex definition, ingredient concentration, or universal suitability claim.
 
-## Layer Lab Niosome Panthenol 5% Serum: What 3,919 K-Beauty Review Signals Show (2026)
+## Layer Lab Niosome Panthenol 5% Serum: What 3,919 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/layer-lab-niosome-panthenol-5-serum.html
 - Published: 2026-11-11
-- Summary: Layer Lab Niosome Panthenol 5% Serum analysis: 4.9 stars from 3,919 K-beauty retail review records, skincare rank 17, star shares, shopper polls, and evidence limits.
+- Summary: Layer Lab Niosome Panthenol 5% Serum analysis: 4.9 stars from 3,919 Olive Young Korea review records, skincare rank 17, star shares, shopper polls, and evidence limits.
 - Rating: 4.9 / 5 from 3,919 reviews (5★ 96% · 4★ 3% · 3★ 1% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 51% · combination 43% · oily 6%
 - Concern poll: hydration 62% · soothing 31% · wrinkle / brightening 7%
@@ -391,11 +378,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was used; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, independently verified formula or concentration, niosome-delivery evidence, or universal suitability claim.
 
-## Rbfy Hyal Prep Glow Bubble Serum: What 11 K-Beauty Review Signals Show (2026)
+## Rbfy Hyal Prep Glow Bubble Serum: What 11 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rbfy-hyal-prep-glow-bubble-serum.html
 - Published: 2026-11-10
-- Summary: Rbfy Hyal Prep Glow Bubble Serum analysis: 5.0 stars from 11 K-beauty retail review records, skincare rank 18, star shares, shopper polls, and strict small-sample limits.
+- Summary: Rbfy Hyal Prep Glow Bubble Serum analysis: 5.0 stars from 11 Olive Young Korea review records, skincare rank 18, star shares, shopper polls, and strict small-sample limits.
 - Rating: 5.0 / 5 from 11 reviews (5★ 100% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 45% · combination 45% · oily 9% (rounded shares total 99%)
 - Concern poll: hydration 100% · soothing 0% · wrinkle / brightening 0%
@@ -403,11 +390,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was exposed; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; exceptionally small 11-record base; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, ingredient concentration, bubble behavior test, or universal suitability claim.
 
-## Rbfy Hyal Prep Plump Ampoule: What 270 K-Beauty Review Signals Show (2026)
+## Rbfy Hyal Prep Plump Ampoule: What 270 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rbfy-hyal-prep-plump-ampoule.html
 - Published: 2026-11-09
-- Summary: Rbfy Hyal Prep Plump Ampoule analysis: 5.0 stars from 270 K-beauty retail review records, skincare rank 3, star shares, shopper polls, and evidence limits.
+- Summary: Rbfy Hyal Prep Plump Ampoule analysis: 5.0 stars from 270 Olive Young Korea review records, skincare rank 3, star shares, shopper polls, and evidence limits.
 - Rating: 5.0 / 5 from 270 reviews (5★ 100% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 49% · combination 43% · oily 8%
 - Concern poll: hydration 86% · soothing 12% · wrinkle / brightening 2%
@@ -415,11 +402,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was exposed; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; modest 270-record base; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, ingredient concentration, or universal suitability claim.
 
-## AESTURA Atobarrier 365 Hydro Cera-HA Ampoule: What 8,237 K-Beauty Review Signals Show (2026)
+## AESTURA Atobarrier 365 Hydro Cera-HA Ampoule: What 8,237 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/aestura-atobarrier-365-hydro-cera-ha-ampoule.html
 - Published: 2026-11-08
-- Summary: AESTURA Atobarrier 365 Hydro Cera-HA Ampoule analysis: 4.8 stars from 8,237 K-beauty retail review records, skincare rank 23, star shares, shopper polls, and evidence limits.
+- Summary: AESTURA Atobarrier 365 Hydro Cera-HA Ampoule analysis: 4.8 stars from 8,237 Olive Young Korea review records, skincare rank 23, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 8,237 reviews (5★ 88% · 4★ 9% · 3★ 2% · 2★ 0% · 1★ 0%; displayed rows total 99% after rounding)
 - Skin-type poll: dry 47% · combination 47% · oily 6%
 - Concern poll: hydration 71% · soothing 28% · wrinkle / brightening 1%
@@ -427,11 +414,11 @@
 - Aggregate themes: no reliable retailer-generated theme summary was exposed; none was inferred from individual review text.
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, ingredient concentration, or universal suitability claim.
 
-## Torriden Balanceful Cica Control Serum: What 6,744 K-Beauty Review Signals Show (2026)
+## Torriden Balanceful Cica Control Serum: What 6,744 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/torriden-balanceful-cica-control-serum.html
 - Published: 2026-11-07
-- Summary: Torriden Balanceful Cica Control Serum analysis: 4.7 stars from 6,744 K-beauty retail review records, skincare rank 31, star shares, shopper polls, themes, and evidence limits.
+- Summary: Torriden Balanceful Cica Control Serum analysis: 4.7 stars from 6,744 Olive Young Korea review records, skincare rank 31, star shares, shopper polls, themes, and evidence limits.
 - Rating: 4.7 / 5 from 6,744 reviews (5★ 79% · 4★ 14% · 3★ 5% · 2★ 1% · 1★ 1%)
 - Skin-type poll: combination 59% · dry 22% · oily 19%
 - Concern poll: soothing 76% · hydration 23% · wrinkle / brightening 1%
@@ -439,11 +426,11 @@
 - Anonymous aggregate themes: 87% positive in the retailer's undisclosed recent-summary subset; broad themes concerned calming or visible-redness impressions, mild-feeling use, and light moisture or non-greasy absorption.
 - Limits: retailer-displayed rounded aggregates; automated-summary method and sample size undisclosed; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, cica or centella concentration, or universal suitability claim.
 
-## Anua Heartleaf 77 Hyaluronic Soothing Toner: What 2,614 K-Beauty Review Signals Show (2026)
+## Anua Heartleaf 77 Hyaluronic Soothing Toner: What 2,614 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-heartleaf-77-hyaluronic-soothing-toner.html
 - Published: 2026-11-06
-- Summary: Anua Heartleaf 77 Hyaluronic Soothing Toner analysis: 4.8 stars from 2,614 K-beauty retail review records, skincare rank 4, star shares, shopper polls, and evidence limits.
+- Summary: Anua Heartleaf 77 Hyaluronic Soothing Toner analysis: 4.8 stars from 2,614 Olive Young Korea review records, skincare rank 4, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 2,614 reviews (5★ 88% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 1%; rounded shares total 99%)
 - Skin-type poll: combination 57% · dry 27% · oily 16%
 - Concern poll: soothing 62% · hydration 37% · wrinkle / brightening 1%
@@ -451,11 +438,11 @@
 - Anonymous aggregate themes: no usable official theme summary was exposed, so none is inferred.
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, heartleaf or hyaluronic-acid concentration, or universal suitability claim.
 
-## BIOHEAL BOH Shurink Home Skin Booster × Collagen Serum: What 1,293 K-Beauty Review Signals Show (2026)
+## BIOHEAL BOH Shurink Home Skin Booster × Collagen Serum: What 1,293 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bioheal-boh-shurink-home-skin-booster-collagen-serum.html
 - Published: 2026-11-05
-- Summary: BIOHEAL BOH Shurink Home Skin Booster × Collagen Serum analysis: 4.8 stars from 1,293 K-beauty retail review records, skincare rank 12, star shares, shopper polls, themes, and evidence limits.
+- Summary: BIOHEAL BOH Shurink Home Skin Booster × Collagen Serum analysis: 4.8 stars from 1,293 Olive Young Korea review records, skincare rank 12, star shares, shopper polls, themes, and evidence limits.
 - Rating: 4.8 / 5 from 1,293 reviews (5★ 86% · 4★ 11% · 3★ 2% · 2★ 0% · 1★ 1%)
 - Skin-type poll: combination 54% · dry 39% · oily 7%
 - Concern poll: hydration 44% · wrinkle / brightening 30% · soothing 27% (rounded shares total 101%)
@@ -463,11 +450,11 @@
 - Anonymous recent-summary signal: 91% positive; broad themes around firmness or pore impressions, moisture and spreadability, and makeup adherence.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product or device photo, firsthand use, clinical or instrument endpoint, device-performance evidence, collagen source or concentration, verified formula details, or universal suitability claim.
 
-## numbuzin No.3 Skin Softening Serum: What 10,260 K-Beauty Review Signals Show (2026)
+## numbuzin No.3 Skin Softening Serum: What 10,260 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/numbuzin-no-3-skin-softening-serum.html
 - Published: 2026-11-04
-- Summary: numbuzin No.3 Skin Softening Serum analysis: 4.8 stars from 10,260 K-beauty retail review records, skincare rank 7, star shares, shopper polls, and evidence limits.
+- Summary: numbuzin No.3 Skin Softening Serum analysis: 4.8 stars from 10,260 Olive Young Korea review records, skincare rank 7, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 10,260 reviews (5★ 88% · 4★ 8% · 3★ 3% · 2★ 1% · 1★ 1%; rounded shares total 101%)
 - Skin-type poll: combination 61% · dry 27% · oily 12%
 - Concern poll: hydration 54% · soothing 23% · wrinkle / brightening 22% (rounded shares total 99%)
@@ -475,11 +462,11 @@
 - Anonymous aggregate themes: no usable official theme summary was exposed, so none is inferred.
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, use test, pore or texture endpoint, clinical hydration endpoint, verified formula details, ingredient concentration, or universal suitability claim.
 
-## BIOHEAL BOH Probioderm 3D Lifting Ampoule: What 1,671 K-Beauty Review Signals Show (2026)
+## BIOHEAL BOH Probioderm 3D Lifting Ampoule: What 1,671 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bioheal-boh-probioderm-3d-lifting-ampoule.html
 - Published: 2026-11-03
-- Summary: BIOHEAL BOH Probioderm 3D Lifting Ampoule analysis: 4.8 stars from 1,671 K-beauty retail review records, skincare rank 20, star shares, shopper polls, themes, and evidence limits.
+- Summary: BIOHEAL BOH Probioderm 3D Lifting Ampoule analysis: 4.8 stars from 1,671 Olive Young Korea review records, skincare rank 20, star shares, shopper polls, themes, and evidence limits.
 - Rating: 4.8 / 5 from 1,671 reviews (5★ 89% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 0%; rounded shares total 99%)
 - Skin-type poll: dry 53% · combination 43% · oily 3% (rounded shares total 99%)
 - Concern poll: hydration 53% · wrinkle / brightening 27% · soothing 20%
@@ -487,22 +474,22 @@
 - Anonymous recent-summary signal: 91% positive; broad themes around firmness impressions, moisture retention, and mild-feeling use.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product photo, use test, clinical lifting or hydration endpoint, verified formula details, ingredient concentration, or universal suitability claim.
 
-## medicube PDRN Pink Collagen Glow Jelly Mist: What 5,524 K-Beauty Review Signals Show (2026)
+## medicube PDRN Pink Collagen Glow Jelly Mist: What 5,524 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/medicube-pdrn-pink-collagen-glow-jelly-mist.html
 - Published: 2026-11-02
-- Summary: medicube PDRN Pink Collagen Glow Jelly Mist analysis: 4.7 stars from 5,524 K-beauty retail review records, skincare rank 2, star shares, shopper polls, and evidence limits.
+- Summary: medicube PDRN Pink Collagen Glow Jelly Mist analysis: 4.7 stars from 5,524 Olive Young Korea review records, skincare rank 2, star shares, shopper polls, and evidence limits.
 - Rating: 4.7 / 5 from 5,524 reviews (5★ 79% · 4★ 13% · 3★ 6% · 2★ 2% · 1★ 1%; rounded shares total 101%)
 - Skin-type poll: dry 47% · combination 47% · oily 6%
 - Concern poll: hydration 74% · soothing 19% · wrinkle / brightening 7%
 - Irritation poll: gentle 72% · ordinary 26% · felt irritation 2%
 - Anonymous aggregate themes: no usable official theme summary was exposed, so none is inferred.
 - Limits: no individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, PDRN source or concentration, collagen measurement, or universal suitability claim.
-## belif Moisturizing Bomb / Aqua Bomb: What 10,078 K-Beauty Review Signals Show (2026)
+## belif Moisturizing Bomb / Aqua Bomb: What 10,078 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/belif-moisturizing-bomb-aqua-bomb.html
 - Published: 2026-11-01
-- Summary: belif Moisturizing Bomb / Aqua Bomb listing analysis: 4.9 stars from 10,078 K-beauty retail review records, skincare rank 5, star shares, shopper polls, themes, and option-level limits.
+- Summary: belif Moisturizing Bomb / Aqua Bomb listing analysis: 4.9 stars from 10,078 Olive Young Korea review records, skincare rank 5, star shares, shopper polls, themes, and option-level limits.
 - Rating: 4.9 / 5 from 10,078 reviews (5★ 93% · 4★ 5% · 3★ 2% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 47% · combination 45% · oily 8%
 - Concern poll: hydration 78% · soothing 22% · wrinkle / brightening 1% (rounded shares total 101%)
@@ -510,11 +497,11 @@
 - Anonymous recent-summary signal: 96% positive; broad themes around lasting moisture impressions, makeup preparation, and mild-feeling use.
 - Limits: the listing combines Moisturizing Bomb and Aqua Bomb options; aggregates are not option-separated. No individual review text, reviewer identity, product photo, firsthand use, clinical or instrument endpoint, verified formula details, or universal suitability claim.
 
-## Medicube AGE-R Booster Pro X2: What 53 K-Beauty Review Signals Show (2026)
+## Medicube AGE-R Booster Pro X2: What 53 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/medicube-age-r-booster-pro-x2.html
 - Published: 2026-10-31
-- Summary: Medicube AGE-R Booster Pro X2 analysis: 5.0 stars from 53 K-beauty retail review records, skincare rank 10, star shares, package context, and strict small-sample limits.
+- Summary: Medicube AGE-R Booster Pro X2 analysis: 5.0 stars from 53 Olive Young Korea review records, skincare rank 10, star shares, package context, and strict small-sample limits.
 - Rating: 5.0 / 5 from 53 reviews (5★ 98% · 4★ 0% · 3★ 2% · 2★ 0% · 1★ 0%)
 - Skin-type poll: no usable distribution exposed.
 - Concern poll: no usable distribution exposed.
@@ -522,11 +509,11 @@
 - Anonymous recent-summary signal: none exposed; no topic or sentiment aggregate was inferred from individual reviews.
 - Limits: small retailer-displayed rounded aggregate; no individual review text, reviewer identity, product photo, use test, clinical or instrument endpoint, verified technical specification, durability series, or universal suitability claim.
 
-## Ongredients Skin Barrier Calming Lotion EX: What 9,647 K-Beauty Review Signals Show (2026)
+## Ongredients Skin Barrier Calming Lotion EX: What 9,647 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/ongredients-skin-barrier-calming-lotion-ex.html
 - Published: 2026-10-30
-- Summary: Ongredients Skin Barrier Calming Lotion EX analysis: 4.9 stars from 9,647 K-beauty retail review records, skincare rank 12, star shares, shopper polls, themes, and evidence limits.
+- Summary: Ongredients Skin Barrier Calming Lotion EX analysis: 4.9 stars from 9,647 Olive Young Korea review records, skincare rank 12, star shares, shopper polls, themes, and evidence limits.
 - Rating: 4.9 / 5 from 9,647 reviews (5★ 93% · 4★ 4% · 3★ 2% · 2★ 0% · 1★ 1%)
 - Skin-type poll: dry 52% · combination 42% · oily 6%
 - Concern poll: hydration 82% · soothing 17% · wrinkle / brightening 2% (rounded shares total 101%)
@@ -534,18 +521,18 @@
 - Anonymous recent-summary signal: 89% positive; broad themes around makeup preparation, moisture or glow impressions, and mild-feeling or soothing use.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product photo, use test, clinical hydration or barrier endpoint, verified formula details, or universal suitability claim.
 
-## Medicube PDRN Glow Toning Booster: What 8 K-Beauty Review Signals Show (2026)
+## Medicube PDRN Glow Toning Booster: What 8 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/medicube-pdrn-glow-toning-booster.html
 - Published: 2026-10-29
-- Summary: Medicube PDRN Glow Toning Booster analysis: 5.0 stars from 8 K-beauty retail review records, skincare rank 2, star shares, shopper polls, and strict small-sample limits.
+- Summary: Medicube PDRN Glow Toning Booster analysis: 5.0 stars from 8 Olive Young Korea review records, skincare rank 2, star shares, shopper polls, and strict small-sample limits.
 - Rating: 5.0 / 5 from 8 reviews (5★ 100% · 4★ 0% · 3★ 0% · 2★ 0% · 1★ 0%)
 
-## SKIN1004 Madagascar Centella Soothing Cream: What 510 K-Beauty Review Signals Show (2026)
+## SKIN1004 Madagascar Centella Soothing Cream: What 510 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/skin1004-madagascar-centella-soothing-cream.html
 - Published: 2026-10-28
-- Summary: SKIN1004 Madagascar Centella Soothing Cream analysis: 4.8 stars from 510 K-beauty retail review records, skincare rank 28, star shares, shopper polls, and evidence limits.
+- Summary: SKIN1004 Madagascar Centella Soothing Cream analysis: 4.8 stars from 510 Olive Young Korea review records, skincare rank 28, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 510 reviews (5★ 91% · 4★ 5% · 3★ 2% · 2★ 1% · 1★ 1%)
 - Skin-type poll: combination 50% · dry 30% · oily 20%
 - Concern poll: soothing 49% · hydration 48% · wrinkle / brightening 2% (rounded shares total 99%)
@@ -553,11 +540,11 @@
 - Anonymous recent-summary signal: 88% positive; broad themes around a fresh gel-type feel, soothing impressions, and easy spreading or makeup preparation.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product photo, use test, clinical soothing or hydration endpoint, verified formula details, or universal suitability claim.
 
-## Zeroid Intensive Cream Mist: What 78 K-Beauty Review Signals Show (2026)
+## Zeroid Intensive Cream Mist: What 78 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/zeroid-intensive-cream-mist.html
 - Published: 2026-10-27
-- Summary: Zeroid Intensive Cream Mist analysis: 4.9 stars from 78 K-beauty retail review records, skincare rank 18, exposed star shares, shopper polls, and evidence limits.
+- Summary: Zeroid Intensive Cream Mist analysis: 4.9 stars from 78 Olive Young Korea review records, skincare rank 18, exposed star shares, shopper polls, and evidence limits.
 - Rating: 4.9 / 5 from 78 reviews (exposed rows: 5★ 90% · 4★ 9% · 3★ 1%; no 2★ or 1★ row exposed)
 - Skin-type poll: dry 61% · combination 33% · oily 6%
 - Concern poll: hydration 76% · soothing 20% · wrinkle / brightening 5% (rounded shares total 101%)
@@ -565,11 +552,11 @@
 - Anonymous recent-summary signal: none exposed; the retailer summary response contained no usable topic or sentiment aggregate.
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, use test, instrument hydration or barrier endpoint, verified formula details, inferred lower-star shares, or universal suitability claim.
 
-## numbuzin No.5 Glutathione C Blemish Ampoule: What 22,888 K-Beauty Review Signals Show (2026)
+## numbuzin No.5 Glutathione C Blemish Ampoule: What 22,888 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/numbuzin-no-5-glutathione-c-blemish-ampoule.html
 - Published: 2026-10-25
-- Summary: numbuzin No.5 Glutathione C Blemish Ampoule analysis: 4.7 stars from 22,888 K-beauty retail review records, skincare rank 29, star shares, shopper polls, and evidence limits.
+- Summary: numbuzin No.5 Glutathione C Blemish Ampoule analysis: 4.7 stars from 22,888 Olive Young Korea review records, skincare rank 29, star shares, shopper polls, and evidence limits.
 - Rating: 4.7 / 5 from 22,888 reviews (5★ 80% · 4★ 14% · 3★ 5% · 2★ 1% · 1★ 1%; rounded rows total 101%)
 - Skin-type poll: combination 58% · dry 34% · oily 8%
 - Concern poll: wrinkle / brightening 53% · hydration 24% · soothing 23%
@@ -601,11 +588,11 @@
 - Anonymous recent-summary signal: 100% positive; broad themes around capsule texture and spreadability, pore or firmness impressions, and mild-feeling night-care use.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product photo, use test, pore or elasticity endpoint, verified retinal concentration, or universal suitability claim.
 
-## AESTURA Atobarrier 365 Hydro Essence: What 15,177 K-Beauty Review Signals Show (2026)
+## AESTURA Atobarrier 365 Hydro Essence: What 15,177 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/aestura-atobarrier-365-hydro-essence.html
 - Published: 2026-10-22
-- Summary: AESTURA Atobarrier 365 Hydro Essence analysis: 4.9 stars from 15,177 K-beauty retail review records, skincare rank 25, star shares, shopper polls, and evidence limits.
+- Summary: AESTURA Atobarrier 365 Hydro Essence analysis: 4.9 stars from 15,177 Olive Young Korea review records, skincare rank 25, star shares, shopper polls, and evidence limits.
 - Rating: 4.9 / 5 from 15,177 reviews (5★ 89% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 0%; rounded rows total 99%)
 - Skin-type poll: combination 49% · dry 45% · oily 6%
 - Concern poll: hydration 74% · soothing 26% · wrinkle / brightening 1% (rounded shares total 101%)
@@ -613,11 +600,11 @@
 - Anonymous recent-summary signal: 92% positive; broad themes around moisture or reduced tightness, mild-feeling use, and spreadability or quick absorption.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product photo, use test, clinical hydration endpoint, verified ingredient concentration, or universal suitability claim.
 
-## Redence Tone & Spot Recovery Cream: What 538 K-Beauty Review Signals Show (2026)
+## Redence Tone & Spot Recovery Cream: What 538 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/redence-tone-spot-recovery-cream.html
 - Published: 2026-10-21
-- Summary: Redence Tone & Spot Recovery Cream analysis: 5.0 stars from 538 K-beauty retail review records, skincare rank 18, exposed star rows, shopper polls, and evidence limits.
+- Summary: Redence Tone & Spot Recovery Cream analysis: 5.0 stars from 538 Olive Young Korea review records, skincare rank 18, exposed star rows, shopper polls, and evidence limits.
 - Rating: 5.0 / 5 from 538 reviews (exposed rows: 5★ 99% · 4★ 0% · 3★ 0% · 2★ 0%; no 1★ row exposed)
 - Skin-type poll: combination 50% · dry 43% · oily 7%
 - Concern poll: hydration 53% · wrinkle / brightening 37% · soothing 10%
@@ -625,11 +612,11 @@
 - Anonymous recent-summary signal: 90% positive; broad themes around smoother-feeling or more even-looking texture, moisture and glow impressions, and mild-feeling tone-care impressions.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product photo, use test, clinical pigmentation endpoint, verified ingredient concentration, or universal suitability claim.
 
-## The Harnay Cicade Cream: What 9,481 K-Beauty Review Signals Show (2026)
+## The Harnay Cicade Cream: What 9,481 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/the-harnay-cicade-cream.html
 - Published: 2026-10-20
-- Summary: The Harnay Cicade Cream analysis: 4.8 stars from 9,481 K-beauty retail review records, skincare rank 2, star shares, shopper polls, and evidence limits.
+- Summary: The Harnay Cicade Cream analysis: 4.8 stars from 9,481 Olive Young Korea review records, skincare rank 2, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 9,481 reviews (5★ 87% · 4★ 9% · 3★ 3% · 2★ 1% · 1★ 1%)
 - Skin-type poll: combination 56% · dry 29% · oily 15%
 - Concern poll: hydration 56% · soothing 43% · wrinkle / brightening 1%
@@ -637,22 +624,22 @@
 - Anonymous recent-summary signal: 90% positive; broad themes around makeup adherence, mild-feeling use, and a fresh or light finish.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product photo, use test, clinical endpoint, verified one-use barrier claim, ingredient concentration, or universal suitability claim.
 
-## IOPE Retinol Superbounce Serum: What 1,255 K-Beauty Review Signals Show (2026)
+## IOPE Retinol Superbounce Serum: What 1,255 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/iope-retinol-superbounce-serum.html
 - Published: 2026-10-19
-- Summary: IOPE Retinol Superbounce Serum analysis: 4.8 stars from 1,255 K-beauty retail review records, skincare rank 15, star shares, shopper polls, and evidence limits.
+- Summary: IOPE Retinol Superbounce Serum analysis: 4.8 stars from 1,255 Olive Young Korea review records, skincare rank 15, star shares, shopper polls, and evidence limits.
 - Rating: 4.8 / 5 from 1,255 reviews (5★ 86% · 4★ 10% · 3★ 3% · 2★ 0% · 1★ 1%)
 - Skin-type poll: combination 60% · dry 31% · oily 9%
 - Concern poll: wrinkle / brightening 42% · soothing 33% · hydration 24%
 - Irritation poll: gentle 49% · ordinary 48% · felt irritation 3%
 - Limits: retailer-displayed rounded aggregates; no individual review text, reviewer identity, product photo, use test, clinical endpoint, verified ingredient concentration, or universal suitability claim.
 
-## Dr.G Black Snail Cream: What 7,388 K-Beauty Review Signals Show (2026)
+## Dr.G Black Snail Cream: What 7,388 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dr-g-black-snail-cream.html
 - Published: 2026-10-18
-- Summary: Dr.G Black Snail Cream analysis: 4.9 stars from 7,388 K-beauty retail review records, skincare rank 16, star shares, shopper polls, and evidence limits.
+- Summary: Dr.G Black Snail Cream analysis: 4.9 stars from 7,388 Olive Young Korea review records, skincare rank 16, star shares, shopper polls, and evidence limits.
 - Rating: 4.9 / 5 from 7,388 reviews (5★ 93% · 4★ 6% · 3★ 1% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 53% · combination 42% · oily 4%
 - Concern poll: hydration 67% · soothing 18% · wrinkle / brightening 15%
@@ -660,58 +647,58 @@
 - Anonymous recent-summary signal: 96% positive; broad themes around moisture/nourishment, promotional-pack value, and firmness/glow impressions.
 - Limits: retailer-displayed rounded aggregates and automated themes; no individual review text, reviewer identity, product photo, use test, clinical endpoint, verified ingredient concentration, or universal suitability claim.
 
-## Dongkook Pharmaceutical MadecaCell Barrier MD Cream: What 3,379 K-Beauty Review Signals Show (2026)
+## Dongkook Pharmaceutical MadecaCell Barrier MD Cream: What 3,379 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dongkook-pharmaceutical-madecacell-barrier-md-cream.html
 - Published: 2026-10-17
-- Summary: Dongkook MadecaCell Barrier MD Cream analysis: 4.9 stars from 3,379 K-beauty retail review records, skincare rank 2, star shares, shopper polls, and strict limits.
+- Summary: Dongkook MadecaCell Barrier MD Cream analysis: 4.9 stars from 3,379 Olive Young Korea review records, skincare rank 2, star shares, shopper polls, and strict limits.
 - Rating: 4.9 / 5 from 3,379 reviews (5★ 96% · 4★ 2% · 3★ 1% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 51% · combination 43% · oily 6%
 - Concern poll: hydration 67% · soothing 31% · wrinkle / brightening 2%
 - Irritation poll: gentle 96% · ordinary 4% · felt irritation 0%
 
-## Menokin 30-Second Quick Glow Bubble Capsule Mist Hydra Lift: What 758 K-Beauty Review Signals Show (2026)
+## Menokin 30-Second Quick Glow Bubble Capsule Mist Hydra Lift: What 758 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/menokin-30-second-quick-glow-bubble-capsule-mist-hydra-lift.html
 - Published: 2026-10-16
-- Summary: Menokin Hydra Lift Bubble Capsule Mist analysis: 5.0 stars from 758 K-beauty retail review records, skincare rank 22, star shares, shopper polls, and strict limits.
+- Summary: Menokin Hydra Lift Bubble Capsule Mist analysis: 5.0 stars from 758 Olive Young Korea review records, skincare rank 22, star shares, shopper polls, and strict limits.
 - Rating: 5.0 / 5 from 758 reviews (5★ 97% · 4★ 2% · 3★ 1% · 2★ 0% · 1★ 0%)
 - Skin-type poll: dry 58% · combination 36% · oily 6%
 - Concern poll: hydration 86% · soothing 8% · wrinkle / brightening 6%
 - Irritation poll: gentle 94% · ordinary 6% · felt irritation 0%
 
-## d'Alba Vital Spray Serum Niacinamide 5%: What 249 K-Beauty Review Signals Show (2026)
+## d'Alba Vital Spray Serum Niacinamide 5%: What 249 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dalba-vital-spray-serum-niacinamide-5.html
 - Published: 2026-10-15
-- Summary: d'Alba Vital Spray Serum Niacinamide 5% analysis: 4.9 stars from 249 K-beauty retail review records, skincare rank 1, star shares, shopper polls, and explicit limits.
+- Summary: d'Alba Vital Spray Serum Niacinamide 5% analysis: 4.9 stars from 249 Olive Young Korea review records, skincare rank 1, star shares, shopper polls, and explicit limits.
 - Rating: 4.9 / 5 from 249 reviews (5★ 88% · 4★ 10% · 3★ 2% · 2★ 0% · 1★ 0%)
 - Skin-type poll: combination 46% · dry 45% · oily 8%
 - Concern poll: hydration 54% · soothing 39% · wrinkle / brightening 7%
 - Irritation poll: gentle 65% · ordinary 31% · felt irritation 4%
 
-## Eucerin Hyaluron Epicelline Serum: What 1,414 K-Beauty Review Signals Show (2026)
+## Eucerin Hyaluron Epicelline Serum: What 1,414 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/eucerin-hyaluron-epicelline-serum.html
 - Published: 2026-10-14
-- Summary: Eucerin Hyaluron Epicelline Serum analysis: 4.8 stars from 1,414 K-beauty retail review records, skincare rank 13, star shares, shopper polls, and explicit limits.
+- Summary: Eucerin Hyaluron Epicelline Serum analysis: 4.8 stars from 1,414 Olive Young Korea review records, skincare rank 13, star shares, shopper polls, and explicit limits.
 - Rating: 4.8 / 5 from 1,414 reviews (5★ 84% · 4★ 10% · 3★ 4% · 2★ 0% · 1★ 1%)
 - Skin-type poll: dry 67% · combination 31% · oily 2%
 - Concern poll: hydration 71% · soothing 16% · wrinkle / brightening 13%
 - Irritation poll: gentle 79% · ordinary 20% · felt irritation 1%
 
-## Dominas Cream Rx: What 740 K-Beauty Review Signals Show (2026)
+## Dominas Cream Rx: What 740 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dominas-cream-rx.html
 - Published: 2026-10-14
-- Summary: Dominas Cream Rx: 4.9★ from 740 K-beauty retail review records (94% five-star).
+- Summary: Dominas Cream Rx: 4.9★ from 740 Olive Young Korea review records (94% five-star).
 - Rating: 4.9 / 5 from 740 reviews (5★ 94% · 4★ 4% · 3★ 2% · 2★ 0% · 1★ 0%)
 
-## Torriden DIVE-IN Low Molecular Hyaluronic Acid Intensive Cream: What 276 K-Beauty Review Signals Show (2026)
+## Torriden DIVE-IN Low Molecular Hyaluronic Acid Intensive Cream: What 276 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/torriden-dive-in-low-molecular-hyaluronic-acid-intensive-cream.html
 - Published: 2026-10-13
-- Summary: Torriden DIVE-IN Low Molecular Hyaluronic Acid Intensive Cream: 4.8★ from 276 K-beauty retail review records (88% five-star).
+- Summary: Torriden DIVE-IN Low Molecular Hyaluronic Acid Intensive Cream: 4.8★ from 276 Olive Young Korea review records (88% five-star).
 - Rating: 4.8 / 5 from 276 reviews (5★ 88% · 4★ 8% · 3★ 3% · 2★ 0% · 1★ 1%)
 
 ## AESTURA Atobarrier 365 Capsule Toner: 1,772 Reviews
@@ -720,151 +707,151 @@
 - Published: 2026-10-13
 - Summary: AESTURA Atobarrier 365 Capsule Toner analysis: 4.8 stars from 1,772 K-beauty retail review records, rank-12 context, star shares, shopper polls, and evidence limits.
 
-## CNP Propolis Energy Active Ampule: What 13,293 K-Beauty Review Signals Show (2026)
+## CNP Propolis Energy Active Ampule: What 13,293 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/cnp-propolis-energy-active-ampule.html
 - Published: 2026-10-12
-- Summary: CNP Propolis Energy Active Ampule: 4.9★ from 13,293 K-beauty retail review records (91% five-star).
+- Summary: CNP Propolis Energy Active Ampule: 4.9★ from 13,293 Olive Young Korea review records (91% five-star).
 - Rating: 4.9 / 5 from 13,293 reviews (5★ 91% · 4★ 7% · 3★ 2% · 2★ 0% · 1★ 0%)
 
 ## Ongredients Bakuglow Retinal Booster Shot: 332 Reviews Analyzed
 
 - URL: https://seong918.github.io/beauty_blog/posts/ongredients-bakuglow-retinal-booster-shot.html
 - Published: 2026-10-12
-- Summary: Ongredients Bakuglow Retinal Booster Shot: 5.0 stars from 332 K-beauty retail review records, with displayed star and shopper-poll distributions.
+- Summary: Ongredients Bakuglow Retinal Booster Shot: 5.0 stars from 332 Olive Young Korea review records, with displayed star and shopper-poll distributions.
 
-## Mediheal Madecassoside Derma Serum 50: What 4,720 K-Beauty Review Signals Show (2026)
+## Mediheal Madecassoside Derma Serum 50: What 4,720 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/mediheal-madecassoside-derma-serum-50.html
 - Published: 2026-10-11
-- Summary: Mediheal Madecassoside Derma Serum 50: 4.9★ from 4,720 K-beauty retail review records (92% five-star).
+- Summary: Mediheal Madecassoside Derma Serum 50: 4.9★ from 4,720 Olive Young Korea review records (92% five-star).
 - Rating: 4.9 / 5 from 4,720 reviews (5★ 92% · 4★ 5% · 3★ 2% · 2★ 0% · 1★ 0%)
 
 ## Primera Vitatinol Bouncy Lift Serum: 6,161 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/primera-vitatinol-bouncy-lift-serum.html
 - Published: 2026-10-11
-- Summary: Primera Vitatinol Bouncy Lift Serum analysis: 4.8 stars from 6,161 K-beauty retail review records, skincare rank 21, star shares, shopper polls, and evidence limits.
+- Summary: Primera Vitatinol Bouncy Lift Serum analysis: 4.8 stars from 6,161 Olive Young Korea review records, skincare rank 21, star shares, shopper polls, and evidence limits.
 
 ## CNP Propolis Energy Active Ampoule: 13,243 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/cnp-propolis-energy-active-ampoule.html
 - Published: 2026-10-10
-- Summary: CNP Propolis Energy Active Ampoule analysis: 4.9 stars from 13,243 K-beauty retail review records, skincare rank 6, star shares, shopper polls, and evidence limits.
+- Summary: CNP Propolis Energy Active Ampoule analysis: 4.9 stars from 13,243 Olive Young Korea review records, skincare rank 6, star shares, shopper polls, and evidence limits.
 
-## Wellage Real Hyaluronic Blue 100 Ampoule: What 14,295 K-Beauty Review Signals Show (2026)
+## Wellage Real Hyaluronic Blue 100 Ampoule: What 14,295 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/wellage-real-hyaluronic-blue-100-ampoule.html
 - Published: 2026-10-09
-- Summary: Wellage Real Hyaluronic Blue 100 Ampoule: 4.8★ from 14,295 K-beauty retail review records (89% five-star).
+- Summary: Wellage Real Hyaluronic Blue 100 Ampoule: 4.8★ from 14,295 Olive Young Korea review records (89% five-star).
 - Rating: 4.8 / 5 from 14,295 reviews (5★ 89% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 0%)
 
 ## VT PDRN Essence 100: What 29,916 Review Records Show
 
 - URL: https://seong918.github.io/beauty_blog/posts/vt-pdrn-essence-100.html
 - Published: 2026-10-09
-- Summary: VT PDRN Essence 100 analysis: 4.9 stars from 29,916 K-beauty retail review records, skincare rank 2, star distribution, shopper polls, and evidence limits.
+- Summary: VT PDRN Essence 100 analysis: 4.9 stars from 29,916 Olive Young Korea review records, skincare rank 2, star distribution, shopper polls, and evidence limits.
 
-## Easydew EGFx Downtime Oint Gel: What 1,438 K-Beauty Review Signals Show (2026)
+## Easydew EGFx Downtime Oint Gel: What 1,438 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/easydew-egfx-downtime-oint-gel.html
 - Published: 2026-10-07
-- Summary: Easydew EGFx Downtime Oint Gel: 4.9★ from 1,438 K-beauty retail review records (94% five-star).
+- Summary: Easydew EGFx Downtime Oint Gel: 4.9★ from 1,438 Olive Young Korea review records (94% five-star).
 - Rating: 4.9 / 5 from 1,438 reviews (5★ 94% · 4★ 4% · 3★ 1% · 2★ 0% · 1★ 0%)
 
 ## Hanyul Artemisia Panthenol Bubble Serum: 120 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/hanyul-artemisia-panthenol-hydration-dressing-calming-bubble-serum.html
 - Published: 2026-10-07
-- Summary: Hanyul Artemisia Panthenol Bubble Serum analysis: 4.9 stars from 120 K-beauty retail review records, skincare rank 10, displayed shopper polls, and evidence limits.
+- Summary: Hanyul Artemisia Panthenol Bubble Serum analysis: 4.9 stars from 120 Olive Young Korea review records, skincare rank 10, displayed shopper polls, and evidence limits.
 
-## Real Barrier Extreme Pro-Cera Cream: What 179 K-Beauty Review Signals Show (2026)
+## Real Barrier Extreme Pro-Cera Cream: What 179 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/real-barrier-extreme-pro-cera-cream.html
 - Published: 2026-10-06
-- Summary: Real Barrier Extreme Pro-Cera Cream: 4.9★ from 179 K-beauty retail review records (97% five-star).
+- Summary: Real Barrier Extreme Pro-Cera Cream: 4.9★ from 179 Olive Young Korea review records (97% five-star).
 - Rating: 4.9 / 5 from 179 reviews (5★ 97% · 4★ 3% · 3★ 0% · 2★ 0% · 1★ 1%)
 
 ## Wellage Real Hyaluronic Soothing Cream: 2,854 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/wellage-real-hyaluronic-soothing-cream.html
 - Published: 2026-10-06
-- Summary: Wellage Real Hyaluronic Soothing Cream analysis: 4.9 stars from 2,854 K-beauty retail review records, skincare rank 3, star shares, shopper polls, themes, and strict limits.
+- Summary: Wellage Real Hyaluronic Soothing Cream analysis: 4.9 stars from 2,854 Olive Young Korea review records, skincare rank 3, star shares, shopper polls, themes, and strict limits.
 
-## Odroi Pore Tightening Cream Polia Collagen: What 9,471 K-Beauty Review Signals Show (2026)
+## Odroi Pore Tightening Cream Polia Collagen: What 9,471 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/odroi-pore-tightening-cream-polia-collagen.html
 - Published: 2026-10-05
-- Summary: Odroi Pore Tightening Cream Polia Collagen: 4.8★ from 9,471 K-beauty retail review records (85% five-star).
+- Summary: Odroi Pore Tightening Cream Polia Collagen: 4.8★ from 9,471 Olive Young Korea review records (85% five-star).
 - Rating: 4.8 / 5 from 9,471 reviews (5★ 85% · 4★ 9% · 3★ 4% · 2★ 1% · 1★ 1%)
 
 ## CNP Derma Answer Active Boost PDRN Ampoule: 14,266 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/cnp-derma-answer-active-boost-pdrn-ampoule.html
 - Published: 2026-10-05
-- Summary: CNP Derma Answer Active Boost PDRN Ampoule review analysis: 4.9 stars from 14,266 a Korean K-beauty retail platform records, star shares, polls, rank context, and limits.
+- Summary: CNP Derma Answer Active Boost PDRN Ampoule review analysis: 4.9 stars from 14,266 Olive Young Korea records, star shares, polls, rank context, and limits.
 
 ## mixsoon Hyalpear Pore Bubble Serum: 13,781 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/mixsoon-hyalpear-pore-bubble-serum.html
 - Published: 2026-10-04
-- Summary: mixsoon Hyalpear Pore Bubble Serum analysis: 4.8 stars from 13,781 K-beauty retail review records, skincare rank 12, star shares, shopper polls, and evidence limits.
+- Summary: mixsoon Hyalpear Pore Bubble Serum analysis: 4.8 stars from 13,781 Olive Young Korea review records, skincare rank 12, star shares, shopper polls, and evidence limits.
 
-## Hanyul Artemisia Panthenol Intensive Repair Calming Capsule Cream: What 167 K-Beauty Review Signals Show (2026)
+## Hanyul Artemisia Panthenol Intensive Repair Calming Capsule Cream: What 167 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/hanyul-artemisia-panthenol-intensive-repair-calming-capsule-cream.html
 - Published: 2026-10-03
-- Summary: Hanyul Artemisia Panthenol Intensive Repair Calming Capsule Cream: 5.0★ from 167 K-beauty retail review records (97% five-star).
+- Summary: Hanyul Artemisia Panthenol Intensive Repair Calming Capsule Cream: 5.0★ from 167 Olive Young Korea review records (97% five-star).
 - Rating: 5.0 / 5 from 167 reviews (5★ 97% · 4★ 2% · 3★ 0% · 2★ 1% · 1★ 0%)
 
 ## Zeroid Pimprove Red Control Cream pH4: 1,527 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/zeroid-pimprove-red-control-cream-ph4.html
 - Published: 2026-10-03
-- Summary: Zeroid Pimprove Red Control Cream pH4 analysis: 4.8 stars from 1,527 K-beauty retail review records, skincare rank 7, star shares, shopper polls, and evidence limits.
+- Summary: Zeroid Pimprove Red Control Cream pH4 analysis: 4.8 stars from 1,527 Olive Young Korea review records, skincare rank 7, star shares, shopper polls, and evidence limits.
 
 ## Clinique Ssoak Moisture Cream: 3,942 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/clinique-ssoak-moisture-cream.html
 - Published: 2026-10-02
-- Summary: Clinique Ssoak Moisture Cream analysis: 4.9 stars from 3,942 K-beauty retail review records, skincare rank 1, displayed shopper-poll leads, themes, and strict limits.
+- Summary: Clinique Ssoak Moisture Cream analysis: 4.9 stars from 3,942 Olive Young Korea review records, skincare rank 1, displayed shopper-poll leads, themes, and strict limits.
 
-## 제로이드 Cream: What 13,378 K-Beauty Review Signals Show (2026)
+## 제로이드 Cream: What 13,378 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/cream.html
 - Published: 2026-09-30
-- Summary: 제로이드 Cream: 4.8★ from 13,378 K-beauty retail review records (88% five-star).
+- Summary: 제로이드 Cream: 4.8★ from 13,378 Olive Young Korea review records (88% five-star).
 - Rating: 4.8 / 5 from 13,378 reviews (5★ 88% · 4★ 9% · 3★ 3% · 2★ 0% · 1★ 1%)
 
 ## Menokin 30-Second Bubble Capsule Mist: 290 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/menokin-30-second-quick-glow-bubble-capsule-mist-calming-moisture.html
 - Published: 2026-09-30
-- Summary: Menokin 30-Second Quick Glow Bubble Capsule Mist Calming Moisture analysis: 5.0 stars from 290 K-beauty retail review records, skincare rank 3, star shares, shopper polls, and strict limits.
+- Summary: Menokin 30-Second Quick Glow Bubble Capsule Mist Calming Moisture analysis: 5.0 stars from 290 Olive Young Korea review records, skincare rank 3, star shares, shopper polls, and strict limits.
 
 ## Oars Hyaluron Cica 7-Second Serum: 6,007 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/oars-hyaluron-cica-7-second-serum-in-ampoule.html
 - Published: 2026-09-29
-- Summary: Oars Hyaluron Cica 7-Second Serum-in-Ampoule analysis: 4.9 stars from 6,007 K-beauty retail review records, rank 14, star shares, shopper polls, themes, and limits.
+- Summary: Oars Hyaluron Cica 7-Second Serum-in-Ampoule analysis: 4.9 stars from 6,007 Olive Young Korea review records, rank 14, star shares, shopper polls, themes, and limits.
 
 ## Biotherm Homme Aquapower All-in-One: 1,224 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/biotherm-homme-aquapower-all-in-one.html
 - Published: 2026-09-28
-- Summary: Biotherm Homme Aquapower All-in-One analysis: 4.9 stars from 1,224 K-beauty retail review records, skincare rank 3, option and price context, and explicit data limits.
+- Summary: Biotherm Homme Aquapower All-in-One analysis: 4.9 stars from 1,224 Olive Young Korea review records, skincare rank 3, option and price context, and explicit data limits.
 
 ## Dear Klairs Blue Youth Activating Drop: 4,716 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/dear-klairs-blue-youth-activating-drop.html
 - Published: 2026-09-27
-- Summary: Dear Klairs Blue Youth Activating Drop analysis: 4.8 stars from 4,716 K-beauty retail review records, skincare rank 34, star shares, shopper polls, and explicit limits.
+- Summary: Dear Klairs Blue Youth Activating Drop analysis: 4.8 stars from 4,716 Olive Young Korea review records, skincare rank 34, star shares, shopper polls, and explicit limits.
 
 ## Derma Factory Niacinamide 20% Serum: 19,914 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/derma-factory-niacinamide-20-serum.html
 - Published: 2026-09-27
-- Summary: Derma Factory Niacinamide 20% Serum analysis: 4.8 stars from 19,914 K-beauty retail review records, skincare rank 29, displayed star shares and shopper polls, with explicit limits.
+- Summary: Derma Factory Niacinamide 20% Serum analysis: 4.8 stars from 19,914 Olive Young Korea review records, skincare rank 29, displayed star shares and shopper polls, with explicit limits.
 
 ## Bioderma Cicabio Pommade: 17,701 Reviews (2026)
 
@@ -878,466 +865,473 @@
 - Published: 2026-09-24
 - Summary: Physiogel DMT Facial Cream analysis: 4.8 stars from 24,739 Korean-retailer review records, skincare rank 24, displayed star shares and shopper polls, with clear limits.
 
-## Physiogel Daily Mune Ampoule: What 10,456 K-Beauty Review Signals Show (2026)
+## Physiogel Daily Mune Ampoule: What 10,456 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/physiogel-daily-mune-ampoule.html
 - Published: 2026-09-22
-- Summary: Physiogel Daily Mune Ampoule: 4.8★ from 10,456 K-beauty retail review records (87% five-star).
+- Summary: Physiogel Daily Mune Ampoule: 4.8★ from 10,456 Olive Young Korea review records (87% five-star).
 - Rating: 4.8 / 5 from 10,456 reviews (5★ 87% · 4★ 9% · 3★ 2% · 2★ 0% · 1★ 0%)
 
 ## The Ordinary Glycolic Acid 7% Toner: 6,852 Reviews
 
 - URL: https://seong918.github.io/beauty_blog/posts/the-ordinary-glycolic-acid-7-exfoliating-toner.html
 - Published: 2026-09-21
-- Summary: The Ordinary Glycolic Acid 7% Exfoliating Toner analysis: 4.7 stars from 6,852 K-beauty retail review records, star shares, polls, and careful limits.
+- Summary: The Ordinary Glycolic Acid 7% Exfoliating Toner analysis: 4.7 stars from 6,852 Olive Young Korea review records, star shares, polls, and careful limits.
 
-## Abib Heartleaf Teca Capsule Serum Calming Drop: What 16,687 K-Beauty Review Signals Show (2026)
+## Abib Heartleaf Teca Capsule Serum Calming Drop: What 16,687 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/abib-heartleaf-teca-capsule-serum-calming-drop.html
 - Published: 2026-09-20
-- Summary: Abib Heartleaf Teca Capsule Serum Calming Drop: 4.7★ from 16,687 K-beauty retail review records (83% five-star).
+- Summary: Abib Heartleaf Teca Capsule Serum Calming Drop: 4.7★ from 16,687 Olive Young Korea review records (83% five-star).
 - Rating: 4.7 / 5 from 16,687 reviews (5★ 83% · 4★ 11% · 3★ 5% · 2★ 1% · 1★ 1%)
 
 ## Dr. Althea 345 Relief Cream: 5,425 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dr-althea-345-relief-cream.html
 - Published: 2026-09-20
-- Summary: Dr. Althea 345 Relief Cream analysis: 4.8 stars from 5,425 K-beauty retail review records, rank-16 context, and explicit data limits.
+- Summary: Dr. Althea 345 Relief Cream analysis: 4.8 stars from 5,425 Olive Young Korea review records, rank-16 context, and explicit data limits.
 
 ## Dong-A Pharm Acne Pro Cream: 5,559 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dong-a-pharm-acne-pro-cream.html
 - Published: 2026-09-19
-- Summary: Dong-A Pharm Acne Pro Cream analysis: 4.9 stars from 5,559 K-beauty retail review records, rank-13 context, displayed polls, and strict medical-evidence limits.
+- Summary: Dong-A Pharm Acne Pro Cream analysis: 4.9 stars from 5,559 Olive Young Korea review records, rank-13 context, displayed polls, and strict medical-evidence limits.
 
 ## Round Lab Birch Juice Moisturizing Cream: 11,820 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/round-lab-birch-juice-moisturizing-cream.html
 - Published: 2026-09-18
-- Summary: Round Lab Birch Juice Moisturizing Cream analysis: 4.9 stars from 11,820 K-beauty retail review records, rank-13 context, displayed polls, and explicit evidence limits.
+- Summary: Round Lab Birch Juice Moisturizing Cream analysis: 4.9 stars from 11,820 Olive Young Korea review records, rank-13 context, displayed polls, and explicit evidence limits.
 
-## La Roche-Posay Cicaplast Baume B5: What 34,994 K-Beauty Review Signals Show (2026)
+## La Roche-Posay Cicaplast Baume B5: What 34,994 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/la-roche-posay-cicaplast-baume-b5.html
 - Published: 2026-09-17
-- Summary: La Roche-Posay Cicaplast Baume B5: 4.8★ from 34,994 K-beauty retail review records (87% five-star).
+- Summary: La Roche-Posay Cicaplast Baume B5: 4.8★ from 34,994 Olive Young Korea review records (87% five-star).
 - Rating: 4.8 / 5 from 34,994 reviews (5★ 87% · 4★ 9% · 3★ 3% · 2★ 1% · 1★ 1%)
 
 ## Ideal For Men Perfect All-in-One: 20,152 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/ideal-for-men-perfect-all-in-one.html
 - Published: 2026-09-17
-- Summary: Ideal For Men Perfect All-in-One analysis: 4.9 stars from 20,152 K-beauty retail review records, rank-one context, displayed polls, and explicit evidence limits.
+- Summary: Ideal For Men Perfect All-in-One analysis: 4.9 stars from 20,152 Olive Young Korea review records, rank-one context, displayed polls, and explicit evidence limits.
 
 ## Hanyul Mugwort Hyal Serum: 6,007 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/hanyul-mugwort-hyal-serum.html
 - Published: 2026-09-16
-- Summary: Hanyul Mugwort Hyal Serum analysis: 4.8 stars from 6,007 K-beauty retail review records, rank-two context, displayed polls, and explicit evidence limits.
+- Summary: Hanyul Mugwort Hyal Serum analysis: 4.8 stars from 6,007 Olive Young Korea review records, rank-two context, displayed polls, and explicit evidence limits.
 
-## innisfree Retinol Cica Pore Mark Ampoule: What 4,923 K-Beauty Review Signals Show (2026)
+## innisfree Retinol Cica Pore Mark Ampoule: What 4,923 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/innisfree-retinol-cica-pore-mark-ampoule.html
 - Published: 2026-09-15
-- Summary: innisfree Retinol Cica Pore Mark Ampoule: 4.9★ from 4,923 K-beauty retail review records (93% five-star).
+- Summary: innisfree Retinol Cica Pore Mark Ampoule: 4.9★ from 4,923 Olive Young Korea review records (93% five-star).
 - Rating: 4.9 / 5 from 4,923 reviews (5★ 93% · 4★ 6% · 3★ 1% · 2★ 0% · 1★ 0%)
 
 ## S.NATURE Aqua Squalane Serum: 16,584 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-serum.html
 - Published: 2026-09-15
-- Summary: S.NATURE Aqua Squalane Serum analysis: 4.8 stars from 16,584 K-beauty retail review records, rank-19 context, displayed rating and poll shares, and explicit limits.
+- Summary: S.NATURE Aqua Squalane Serum analysis: 4.8 stars from 16,584 Olive Young Korea review records, rank-19 context, displayed rating and poll shares, and explicit limits.
 
 ## Eucerin Hyaluron 3X Eye Cream: 11,779 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/eucerin-hyaluron-3x-eye-cream.html
 - Published: 2026-09-14
-- Summary: Eucerin Hyaluron 3X Eye Cream analysis: 4.8 stars from 11,779 K-beauty retail review records, rank-19 context, displayed polls, and explicit evidence limits.
+- Summary: Eucerin Hyaluron 3X Eye Cream analysis: 4.8 stars from 11,779 Olive Young Korea review records, rank-19 context, displayed polls, and explicit evidence limits.
 
 ## AESTURA Atobarrier 365 Lotion: 6,475 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/aestura-atobarrier-365-lotion.html
 - Published: 2026-09-13
-- Summary: AESTURA Atobarrier 365 Lotion analysis: 4.9 stars from 6,475 K-beauty retail review records, rank-23 context, displayed polls, and explicit evidence limits.
+- Summary: AESTURA Atobarrier 365 Lotion analysis: 4.9 stars from 6,475 Olive Young Korea review records, rank-23 context, displayed polls, and explicit evidence limits.
 
-## Dong-A Pharm Pigmentation Pro Cream: What 6,009 K-Beauty Review Signals Show (2026)
+## Dong-A Pharm Pigmentation Pro Cream: What 6,009 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dong-a-pharm-pigmentation-pro-cream.html
 - Published: 2026-09-09
-- Summary: Dong-A Pharm Pigmentation Pro Cream: 4.9★ from 6,009 K-beauty retail review records (94% five-star).
+- Summary: Dong-A Pharm Pigmentation Pro Cream: 4.9★ from 6,009 Olive Young Korea review records (94% five-star).
 - Rating: 4.9 / 5 from 6,009 reviews (5★ 94% · 4★ 3% · 3★ 2% · 2★ 0% · 1★ 0%)
 
-## IOPE Retinol Retijection Serum: What 635 K-Beauty Review Signals Show (2026)
+## IOPE Retinol Retijection Serum: What 635 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/iope-retinol-retijection-serum.html
 - Published: 2026-09-08
-- Summary: IOPE Retinol Retijection Serum: 4.8★ from 635 K-beauty retail review records (85% five-star).
+- Summary: IOPE Retinol Retijection Serum: 4.8★ from 635 Olive Young Korea review records (85% five-star).
 - Rating: 4.8 / 5 from 635 reviews (5★ 85% · 4★ 12% · 3★ 2% · 2★ 0% · 1★ 1%)
 
-## La Roche-Posay Cicaplast Multi Repair Cream: What 20,335 K-Beauty Review Signals Show (2026)
+## La Roche-Posay Cicaplast Multi Repair Cream: What 20,335 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/la-roche-posay-cicaplast-multi-repair-cream.html
 - Published: 2026-09-07
-- Summary: La Roche-Posay Cicaplast Multi Repair Cream: 4.8★ from 20,335 K-beauty retail review records (84% five-star).
+- Summary: La Roche-Posay Cicaplast Multi Repair Cream: 4.8★ from 20,335 Olive Young Korea review records (84% five-star).
 - Rating: 4.8 / 5 from 20,335 reviews (5★ 84% · 4★ 10% · 3★ 4% · 2★ 1% · 1★ 1%)
 
-## S.NATURE Aqua Squalane Water Cream: What 58,923 K-Beauty Review Signals Show (2026)
+## Biodance 잠시만 기다리십시오…: What 2,993 Olive Young Review Signals Show (2026)
+
+- URL: https://seong918.github.io/beauty_blog/posts/biodance.html
+- Published: 2026-09-06
+- Summary: Biodance 잠시만 기다리십시오…: 4.9★ from 2,993 Olive Young Korea review records (91% five-star).
+- Rating: 4.9 / 5 from 2,993 reviews (5★ 91% · 4★ 6% · 3★ 2% · 2★ 0% · 1★ 1%)
+
+## S.NATURE Aqua Squalane Water Cream: What 58,923 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-water-cream.html
 - Published: 2026-09-05
-- Summary: S.NATURE Aqua Squalane Water Cream: 4.8★ from 58,923 K-beauty retail review records (86% five-star).
+- Summary: S.NATURE Aqua Squalane Water Cream: 4.8★ from 58,923 Olive Young Korea review records (86% five-star).
 - Rating: 4.8 / 5 from 58,923 reviews (5★ 86% · 4★ 10% · 3★ 3% · 2★ 1% · 1★ 1%)
 
 ## d'Alba First Spray Serum Peptide: What 54,947 Reviews Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dalba-first-spray-serum-peptide.html
 - Published: 2026-09-05
-- Summary: d'Alba First Spray Serum Peptide analysis: 4.9 stars from 54,947 K-beauty retail review records, rank-five context, displayed polls, and explicit limits.
+- Summary: d'Alba First Spray Serum Peptide analysis: 4.9 stars from 54,947 Olive Young Korea review records, rank-five context, displayed polls, and explicit limits.
 
-## Anua PDRN Hyaluronic Acid Capsule 100 Serum: What 22,913 K-Beauty Review Signals Show (2026)
+## Anua PDRN Hyaluronic Acid Capsule 100 Serum: What 22,913 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-pdrn-hyaluronic-acid-capsule-100-serum.html
 - Published: 2026-09-04
-- Summary: Anua PDRN Hyaluronic Acid Capsule 100 Serum: 4.8★ from 22,913 K-beauty retail review records (85% five-star).
+- Summary: Anua PDRN Hyaluronic Acid Capsule 100 Serum: 4.8★ from 22,913 Olive Young Korea review records (85% five-star).
 - Rating: 4.8 / 5 from 22,913 reviews (5★ 85% · 4★ 10% · 3★ 4% · 2★ 1% · 1★ 1%)
 
-## Real Barrier Extreme Cream: What 12,325 K-Beauty Review Signals Show (2026)
+## Real Barrier Extreme Cream: What 12,325 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/real-barrier-extreme-cream.html
 - Published: 2026-09-03
-- Summary: Real Barrier Extreme Cream: 4.9★ from 12,325 K-beauty retail review records (90% five-star).
+- Summary: Real Barrier Extreme Cream: 4.9★ from 12,325 Olive Young Korea review records (90% five-star).
 - Rating: 4.9 / 5 from 12,325 reviews (5★ 90% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 0%)
 
 ## Eucerin Thiamidol Booster Serum: What 694 Reviews Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/eucerin-thiamidol-booster-serum.html
 - Published: 2026-09-03
-- Summary: Eucerin Thiamidol Booster Serum analysis: 4.7 stars from 694 K-beauty retail review records, rank-eight context, displayed poll limits, and careful buying checks.
+- Summary: Eucerin Thiamidol Booster Serum analysis: 4.7 stars from 694 Olive Young Korea review records, rank-eight context, displayed poll limits, and careful buying checks.
 
-## Torriden Dive-In Low Molecular Hyaluronic Acid Serum: What 2,203 K-Beauty Review Signals Show (2026)
+## Torriden Dive-In Low Molecular Hyaluronic Acid Serum: What 2,203 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/torriden-dive-in-low-molecular-hyaluronic-acid-serum.html
 - Published: 2026-09-02
-- Summary: Torriden Dive-In Low Molecular Hyaluronic Acid Serum: 4.9★ from 2,203 K-beauty retail review records (90% five-star).
+- Summary: Torriden Dive-In Low Molecular Hyaluronic Acid Serum: 4.9★ from 2,203 Olive Young Korea review records (90% five-star).
 - Rating: 4.9 / 5 from 2,203 reviews (5★ 90% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 1%)
 
 ## Goodal Green Tangerine Vita C Serum Alpha: What 3,062 Reviews Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/goodal-green-tangerine-vita-c-dark-spot-care-serum-alpha.html
 - Published: 2026-09-02
-- Summary: Goodal Green Tangerine Vita C Dark Spot Care Serum Alpha analysis: 4.8 stars from 3,062 K-beauty retail review records, rank-four context, displayed polls, and explicit evidence limits.
+- Summary: Goodal Green Tangerine Vita C Dark Spot Care Serum Alpha analysis: 4.8 stars from 3,062 Olive Young Korea review records, rank-four context, displayed polls, and explicit evidence limits.
 
-## 바이오힐보 Mist 2종: What 2,165 K-Beauty Review Signals Show (2026)
+## 바이오힐보 Mist 2종: What 2,165 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/mist-2.html
 - Published: 2026-09-01
-- Summary: 바이오힐보 Mist 2종: 4.9★ from 2,165 K-beauty retail review records (91% five-star).
+- Summary: 바이오힐보 Mist 2종: 4.9★ from 2,165 Olive Young Korea review records (91% five-star).
 - Rating: 4.9 / 5 from 2,165 reviews (5★ 91% · 4★ 7% · 3★ 1% · 2★ 0% · 1★ 1%)
 
 ## Zeroid Intensive Cream: What 12,535 Review Records Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/zeroid-intensive-cream.html
 - Published: 2026-09-01
-- Summary: Zeroid Intensive Cream analysis: 4.8 stars from 12,535 K-beauty retail review records, rank-two context, displayed polls, and explicit evidence limits.
+- Summary: Zeroid Intensive Cream analysis: 4.8 stars from 12,535 Olive Young Korea review records, rank-two context, displayed polls, and explicit evidence limits.
 
 ## Anua TXA Niacin Dark Spot Serum: What 5,954 Review Records Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-txa-niacin-dark-spot-serum.html
 - Published: 2026-08-31
-- Summary: Anua TXA Niacin Dark Spot Serum analysis: 4.8 stars from 5,954 K-beauty retail review records, rank-seven context, displayed polls, themes, and limits.
+- Summary: Anua TXA Niacin Dark Spot Serum analysis: 4.8 stars from 5,954 Olive Young Korea review records, rank-seven context, displayed polls, themes, and limits.
 
-## Centellian24 Madeca Cream Time Reverse: What 8,497 K-Beauty Review Signals Show (2026)
+## Centellian24 Madeca Cream Time Reverse: What 8,497 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/centellian24-madeca-cream-time-reverse.html
 - Published: 2026-08-30
-- Summary: Centellian24 Madeca Cream Time Reverse: 4.9★ from 8,497 K-beauty retail review records (90% five-star).
+- Summary: Centellian24 Madeca Cream Time Reverse: 4.9★ from 8,497 Olive Young Korea review records (90% five-star).
 - Rating: 4.9 / 5 from 8,497 reviews (5★ 90% · 4★ 7% · 3★ 2% · 2★ 0% · 1★ 0%)
 
 ## BLANC NATURE 9x Concentrated Heartleaf Toner: What 6,137 Review Records Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/blanc-nature-9x-concentrated-heartleaf-toner.html
 - Published: 2026-08-30
-- Summary: BLANC NATURE 9x Concentrated Heartleaf Toner analysis: 5.0 stars from 6,137 K-beauty retail review records, rank-eight context, displayed polls, and limits.
+- Summary: BLANC NATURE 9x Concentrated Heartleaf Toner analysis: 5.0 stars from 6,137 Olive Young Korea review records, rank-eight context, displayed polls, and limits.
 
-## medicube PDRN Pink Peptide Ampoule: What 15,113 K-Beauty Review Signals Show (2026)
+## medicube PDRN Pink Peptide Ampoule: What 15,113 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/medicube-pdrn-pink-peptide-ampoule.html
 - Published: 2026-08-29
-- Summary: medicube PDRN Pink Peptide Ampoule: 4.8★ from 15,113 K-beauty retail review records (85% five-star).
+- Summary: medicube PDRN Pink Peptide Ampoule: 4.8★ from 15,113 Olive Young Korea review records (85% five-star).
 - Rating: 4.8 / 5 from 15,113 reviews (5★ 85% · 4★ 9% · 3★ 4% · 2★ 1% · 1★ 1%)
 
 ## belif Frozen Cream: What 14,013 Review Records Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/belif-frozen-cream.html
 - Published: 2026-08-29
-- Summary: belif Frozen Cream analysis: 4.9 stars from 14,013 K-beauty retail review records, rank-three context, displayed polls, anonymous themes, and limits.
+- Summary: belif Frozen Cream analysis: 4.9 stars from 14,013 Olive Young Korea review records, rank-three context, displayed polls, anonymous themes, and limits.
 
-## 바이오힐보 3D리프팅 Cream: What 6,547 K-Beauty Review Signals Show (2026)
+## 바이오힐보 3D리프팅 Cream: What 6,547 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/3d-cream.html
 - Published: 2026-08-28
-- Summary: 바이오힐보 3D리프팅 Cream: 4.9★ from 6,547 K-beauty retail review records (89% five-star).
+- Summary: 바이오힐보 3D리프팅 Cream: 4.9★ from 6,547 Olive Young Korea review records (89% five-star).
 - Rating: 4.9 / 5 from 6,547 reviews (5★ 89% · 4★ 8% · 3★ 2% · 2★ 0% · 1★ 0%)
 
 ## Anua Heartleaf 77 B3 Zinc Trouble Serum: What 547 Review Records Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-heartleaf-77-b3-zinc-trouble-serum.html
 - Published: 2026-08-28
-- Summary: Anua Heartleaf 77 B3 Zinc Trouble Serum analysis: 4.7 stars from 547 K-beauty retail review records, rank-three context, displayed polls, and limits.
+- Summary: Anua Heartleaf 77 B3 Zinc Trouble Serum analysis: 4.7 stars from 547 Olive Young Korea review records, rank-three context, displayed polls, and limits.
 
 ## Bioderma Atoderm Facial Lotion: What 27 Review Records Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bioderma-atoderm-facial-lotion.html
 - Published: 2026-08-27
-- Summary: Bioderma Atoderm Facial Lotion analysis: 5.0 stars from 27 K-beauty retail review records, rank-three context, displayed polls, and small-sample limits.
+- Summary: Bioderma Atoderm Facial Lotion analysis: 5.0 stars from 27 Olive Young Korea review records, rank-three context, displayed polls, and small-sample limits.
 
-## Bioderma Cicabio Cream Plus: 4,306 K-Beauty Review Signals (2026)
+## Bioderma Cicabio Cream Plus: 4,306 Olive Young Review Signals (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bioderma-cicabio-cream-plus.html
 - Published: 2026-08-26
-- Summary: Bioderma Cicabio Cream Plus analysis: 4.8 stars from 4,306 K-beauty retail review records, rank context, price context, and explicit data limits.
+- Summary: Bioderma Cicabio Cream Plus analysis: 4.8 stars from 4,306 Olive Young Korea review records, rank context, price context, and explicit data limits.
 
 ## Kiehl's 1CC Pink Serum: 1 Review Record, What Can It Show? (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/kiehls-1cc-pink-serum.html
 - Published: 2026-08-25
-- Summary: Kiehl's 1CC Pink Serum review-data analysis: 5.0 stars from one a Korean K-beauty retail platform review record, with displayed aggregate polls and strict small-sample limits.
+- Summary: Kiehl's 1CC Pink Serum review-data analysis: 5.0 stars from one Olive Young Korea review record, with displayed aggregate polls and strict small-sample limits.
 
-## AESTURA Atobarrier 365 Cream: What 37,875 K-Beauty Review Signals Show (2026)
+## AESTURA Atobarrier 365 Cream: What 37,875 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/aestura-atobarrier-365-cream.html
 - Published: 2026-08-24
-- Summary: AESTURA Atobarrier 365 Cream: 4.9★ from 37,875 K-beauty retail review records (90% five-star).
+- Summary: AESTURA Atobarrier 365 Cream: 4.9★ from 37,875 Olive Young Korea review records (90% five-star).
 - Rating: 4.9 / 5 from 37,875 reviews (5★ 90% · 4★ 7% · 3★ 2% · 2★ 0% · 1★ 1%)
 
 ## Isntree Onion Newpair Gel Cream Plus: 5,024 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/isntree-onion-newpair-gel-cream-plus.html
 - Published: 2026-08-23
-- Summary: Isntree Onion Newpair Gel Cream Plus review-data analysis: 4.8 stars from 5,024 K-beauty retail review records, with displayed aggregate polls.
+- Summary: Isntree Onion Newpair Gel Cream Plus review-data analysis: 4.8 stars from 5,024 Olive Young Korea review records, with displayed aggregate polls.
 
 ## Anua Peach 70 Niacinamide Serum: 6,584 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-peach-70-niacinamide-serum.html
 - Published: 2026-08-21
-- Summary: Anua Peach 70 Niacinamide Serum review-data analysis: 4.8 stars from 6,584 K-beauty retail review records, with displayed skin, concern, and gentleness polls.
+- Summary: Anua Peach 70 Niacinamide Serum review-data analysis: 4.8 stars from 6,584 Olive Young Korea review records, with displayed skin, concern, and gentleness polls.
 
-## Zeroid Soothing Cream: What 8,967 K-Beauty Review Signals Show (2026)
+## Zeroid Soothing Cream: What 8,967 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/zeroid-soothing-cream.html
 - Published: 2026-08-20
-- Summary: Zeroid Soothing Cream: 4.8★ from 8,967 K-beauty retail review records (87% five-star).
+- Summary: Zeroid Soothing Cream: 4.8★ from 8,967 Olive Young Korea review records (87% five-star).
 - Rating: 4.8 / 5 from 8,967 reviews (5★ 87% · 4★ 9% · 3★ 3% · 2★ 1% · 1★ 1%)
 
 ## IOPE XMD Stem3 Clinical Recovery Serum: 1,837 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/iope-xmd-stem3-clinical-recovery-serum.html
 - Published: 2026-08-20
-- Summary: IOPE XMD Stem3 Clinical Recovery Serum review-data analysis: 4.9 stars from 1,837 K-beauty retail review records, with displayed skin, concern, and gentleness polls.
+- Summary: IOPE XMD Stem3 Clinical Recovery Serum review-data analysis: 4.9 stars from 1,837 Olive Young Korea review records, with displayed skin, concern, and gentleness polls.
 
-## BIODANCE Pore Perfecting Collagen Peptide Serum: What 4,937 K-Beauty Review Signals Show (2026)
+## BIODANCE Pore Perfecting Collagen Peptide Serum: What 4,937 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/biodance-pore-perfecting-collagen-peptide-serum.html
 - Published: 2026-08-19
-- Summary: BIODANCE Pore Perfecting Collagen Peptide Serum: 4.8★ from 4,937 K-beauty retail review records (88% five-star).
+- Summary: BIODANCE Pore Perfecting Collagen Peptide Serum: 4.8★ from 4,937 Olive Young Korea review records (88% five-star).
 - Rating: 4.8 / 5 from 4,937 reviews (5★ 88% · 4★ 8% · 3★ 3% · 2★ 0% · 1★ 1%)
 
-## S.NATURE Aqua Squalane Moisture Cream: What 21,988 K-Beauty Review Signals Show (2026)
+## S.NATURE Aqua Squalane Moisture Cream: What 21,988 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-moisture-cream.html
 - Published: 2026-08-18
-- Summary: S.NATURE Aqua Squalane Moisture Cream: 4.8★ from 21,988 K-beauty retail review records (84% five-star).
+- Summary: S.NATURE Aqua Squalane Moisture Cream: 4.8★ from 21,988 Olive Young Korea review records (84% five-star).
 - Rating: 4.8 / 5 from 21,988 reviews (5★ 84% · 4★ 11% · 3★ 4% · 2★ 1% · 1★ 1%)
 
 ## Bring Green Tea Tree Cica Soothing Cream Plus: 12,540 Reviews (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bring-green-tea-tree-cica-soothing-cream-plus.html
 - Published: 2026-08-18
-- Summary: Bring Green Tea Tree Cica Soothing Cream Plus: 4.8★ from 12,540 K-beauty retail review records, with clearly scoped skin polls.
+- Summary: Bring Green Tea Tree Cica Soothing Cream Plus: 4.8★ from 12,540 Olive Young Korea review records, with clearly scoped skin polls.
 
-## Cellimax The Vita A Retinal Shot Tightening Dual Cream: What 23 K-Beauty Review Signals Show (2026)
+## Cellimax The Vita A Retinal Shot Tightening Dual Cream: What 23 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/cellimax-the-vita-a-retinal-shot-tightening-dual-cream.html
 - Published: 2026-08-16
-- Summary: Cellimax The Vita A Retinal Shot Tightening Dual Cream: 4.7★ from 23 K-beauty retail review records (91% five-star).
+- Summary: Cellimax The Vita A Retinal Shot Tightening Dual Cream: 4.7★ from 23 Olive Young Korea review records (91% five-star).
 - Rating: 4.7 / 5 from 23 reviews (5★ 91% · 4★ 0% · 3★ 0% · 2★ 9% · 1★ 0%)
 
-## VT PDRN Reedle Shot Eye Lifter: What 2,316 K-Beauty Review Signals Show (2026)
+## VT PDRN Reedle Shot Eye Lifter: What 2,316 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/vt-pdrn-reedle-shot-eye-lifter.html
 - Published: 2026-08-15
-- Summary: VT PDRN Reedle Shot Eye Lifter: 4.9★ from 2,316 K-beauty retail review records (92% five-star).
+- Summary: VT PDRN Reedle Shot Eye Lifter: 4.9★ from 2,316 Olive Young Korea review records (92% five-star).
 - Rating: 4.9 / 5 from 2,316 reviews (5★ 92% · 4★ 6% · 3★ 1% · 2★ 0% · 1★ 0%)
 
-## Partion No.Scanine Trouble Serum: What 76,324 K-Beauty Review Signals Show (2026)
+## Partion No.Scanine Trouble Serum: What 76,324 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/partion-no-scanine-trouble-serum.html
 - Published: 2026-08-12
-- Summary: Partion No.Scanine Trouble Serum: 4.9★ from 76,324 K-beauty retail review records (92% five-star).
+- Summary: Partion No.Scanine Trouble Serum: 4.9★ from 76,324 Olive Young Korea review records (92% five-star).
 - Rating: 4.9 / 5 from 76,324 reviews (5★ 92% · 4★ 5% · 3★ 2% · 2★ 0% · 1★ 0%)
 
-## numbuzin No.1 Pantothenic Acid Active Up Soothing Serum: What 15,963 K-Beauty Review Signals Show (2026)
+## numbuzin No.1 Pantothenic Acid Active Up Soothing Serum: What 15,963 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/numbuzin-no-1-pantothenic-acid-active-up-soothing-serum.html
 - Published: 2026-08-10
-- Summary: numbuzin No.1 Pantothenic Acid Active Up Soothing Serum: 4.7★ from 15,963 K-beauty retail review records (83% five-star).
+- Summary: numbuzin No.1 Pantothenic Acid Active Up Soothing Serum: 4.7★ from 15,963 Olive Young Korea review records (83% five-star).
 - Rating: 4.7 / 5 from 15,963 reviews (5★ 83% · 4★ 12% · 3★ 4% · 2★ 1% · 1★ 1%)
 
-## numbuzin No.1 Pantothenic Acid Skincare 100 Blur Powder: What 14,339 K-Beauty Review Signals Show (2026)
+## numbuzin No.1 Pantothenic Acid Skincare 100 Blur Powder: What 14,339 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/numbuzin-no-1-pantothenic-acid-skincare-100-blur-powder.html
 - Published: 2026-08-03
-- Summary: numbuzin No.1 Pantothenic Acid Skincare 100 Blur Powder: 4.8★ from 14,339 K-beauty retail review records (85% five-star).
+- Summary: numbuzin No.1 Pantothenic Acid Skincare 100 Blur Powder: 4.8★ from 14,339 Olive Young Korea review records (85% five-star).
 - Rating: 4.8 / 5 from 14,339 reviews (5★ 85% · 4★ 11% · 3★ 3% · 2★ 1% · 1★ 1%)
 
-## Ongredients Bakuglow Capsule Lotion: What 2,131 K-Beauty Review Signals Show (2026)
+## Ongredients Bakuglow Capsule Lotion: What 2,131 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/ongredients-bakuglow-capsule-lotion.html
 - Published: 2026-08-02
-- Summary: Ongredients Bakuglow Capsule Lotion: 5.0★ from 2,131 K-beauty retail review records (99% five-star).
+- Summary: Ongredients Bakuglow Capsule Lotion: 5.0★ from 2,131 Olive Young Korea review records (99% five-star).
 - Rating: 5.0 / 5 from 2,131 reviews (5★ 99% · 4★ 1% · 3★ 0% · 2★ 0% · 1★ 0%)
 
-## Paula's Choice BHA Liquid Exfoliant: What 832 K-Beauty Review Signals Show (2026)
+## Paula's Choice BHA Liquid Exfoliant: What 832 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/paula-s-choice-bha-liquid-exfoliant.html
 - Published: 2026-08-01
-- Summary: Paula's Choice BHA Liquid Exfoliant: 4.8★ from 832 K-beauty retail review records (85% five-star).
+- Summary: Paula's Choice BHA Liquid Exfoliant: 4.8★ from 832 Olive Young Korea review records (85% five-star).
 - Rating: 4.8 / 5 from 832 reviews (5★ 85% · 4★ 9% · 3★ 4% · 2★ 1% · 1★ 1%)
 
-## Estra Atobarrier 365 Cream: What 7,040 K-Beauty Review Signals Show (2026)
+## Estra Atobarrier 365 Cream: What 7,040 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/estra-atobarrier-365-cream.html
 - Published: 2026-07-31
-- Summary: Estra Atobarrier 365 Cream: 4.8★ from 7,040 K-beauty retail review records (89% five-star).
+- Summary: Estra Atobarrier 365 Cream: 4.8★ from 7,040 Olive Young Korea review records (89% five-star).
 - Rating: 4.8 / 5 from 7,040 reviews (5★ 89% · 4★ 8% · 3★ 2% · 2★ 1% · 1★ 1%)
 
-## Medicube Zero Pore One Day Peptide Serum: What 295 K-Beauty Review Signals Show (2026)
+## Medicube Zero Pore One Day Peptide Serum: What 295 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/medicube-zero-pore-one-day-peptide-serum.html
 - Published: 2026-07-30
-- Summary: Medicube Zero Pore One Day Peptide Serum: 4.8★ from 295 K-beauty retail review records (86% five-star).
+- Summary: Medicube Zero Pore One Day Peptide Serum: 4.8★ from 295 Olive Young Korea review records (86% five-star).
 - Rating: 4.8 / 5 from 295 reviews (5★ 86% · 4★ 9% · 3★ 3% · 2★ 1% · 1★ 1%)
 
-## 디오디너리 Niacinamide 10% 1%: What 12,387 K-Beauty Review Signals Show (2026)
+## 디오디너리 Niacinamide 10% 1%: What 12,387 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/niacinamide-10-1.html
 - Published: 2026-07-29
-- Summary: 디오디너리 Niacinamide 10% 1%: 4.7★ from 12,387 K-beauty retail review records (81% five-star).
+- Summary: 디오디너리 Niacinamide 10% 1%: 4.7★ from 12,387 Olive Young Korea review records (81% five-star).
 - Rating: 4.7 / 5 from 12,387 reviews (5★ 81% · 4★ 13% · 3★ 4% · 2★ 1% · 1★ 1%)
 
-## Bioderma Hydrabio Essence Lotion: What 9,621 K-Beauty Review Signals Show (2026)
+## Bioderma Hydrabio Essence Lotion: What 9,621 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bioderma-hydrabio-essence-lotion.html
 - Published: 2026-07-27
-- Summary: Bioderma Hydrabio Essence Lotion: 4.8★ from 9,621 K-beauty retail review records (86% five-star).
+- Summary: Bioderma Hydrabio Essence Lotion: 4.8★ from 9,621 Olive Young Korea review records (86% five-star).
 
-## Rejudex Derma Repairing Cream: What 1,534 K-Beauty Review Signals Show (2026)
+## Rejudex Derma Repairing Cream: What 1,534 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rejudex-derma-repairing-cream.html
 - Published: 2026-07-26
-- Summary: Rejudex Derma Repairing Cream: 4.9★ from 1,534 K-beauty retail review records (93% five-star).
+- Summary: Rejudex Derma Repairing Cream: 4.9★ from 1,534 Olive Young Korea review records (93% five-star).
 
-## Rejudex Derma Repairing Solution Ampoule: What 106 K-Beauty Review Signals Show (2026)
+## Rejudex Derma Repairing Solution Ampoule: What 106 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rejudex-derma-repairing-solution-ampoule.html
 - Published: 2026-07-23
-- Summary: Rejudex Derma Repairing Solution Ampoule: 5.0★ from 106 K-beauty retail review records (97% five-star).
+- Summary: Rejudex Derma Repairing Solution Ampoule: 5.0★ from 106 Olive Young Korea review records (97% five-star).
 
-## Rejuvedex Derma Repairing Cream: What 1 K-Beauty Review Signals Show (2026)
+## Rejuvedex Derma Repairing Cream: What 1 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/rejuvedex-derma-repairing-cream.html
 - Published: 2026-07-22
-- Summary: Rejuvedex Derma Repairing Cream: 5.0★ from 1 K-beauty retail review records (100% five-star).
+- Summary: Rejuvedex Derma Repairing Cream: 5.0★ from 1 Olive Young Korea review records (100% five-star).
 
-## Bring Green Zinc Teca Trouble Serum Large Size: What 21,810 K-Beauty Review Signals Show (2026)
+## Bring Green Zinc Teca Trouble Serum Large Size: What 21,810 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/bring-green-zinc-teca-trouble-serum-large-size.html
 - Published: 2026-07-21
-- Summary: Bring Green Zinc Teca Trouble Serum Large Size: 4.7★ from 21,810 K-beauty retail review records (82% five-star).
+- Summary: Bring Green Zinc Teca Trouble Serum Large Size: 4.7★ from 21,810 Olive Young Korea review records (82% five-star).
 
-## Physiogel Red Soothing Rosateca Redness Reducing Serum: What 86 K-Beauty Review Signals Show (2026)
+## Physiogel Red Soothing Rosateca Redness Reducing Serum: What 86 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/physiogel-red-soothing-rosateca-redness-reducing-serum.html
 - Published: 2026-07-19
-- Summary: Physiogel Red Soothing Rosateca Redness Reducing Serum: 4.9★ from 86 K-beauty retail review records (93% five-star).
+- Summary: Physiogel Red Soothing Rosateca Redness Reducing Serum: 4.9★ from 86 Olive Young Korea review records (93% five-star).
 
-## Estrar Atobarrier365 Hydro Soothing Cream: What 12,246 K-Beauty Review Signals Show (2026)
+## Estrar Atobarrier365 Hydro Soothing Cream: What 12,246 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/estrar-atobarrier365-hydro-soothing-cream.html
 - Published: 2026-07-18
-- Summary: Estrar Atobarrier365 Hydro Soothing Cream: 4.8★ from 12,246 K-beauty retail review records (88% five-star).
+- Summary: Estrar Atobarrier365 Hydro Soothing Cream: 4.8★ from 12,246 Olive Young Korea review records (88% five-star).
 
-## Celladix Trouble Sebum Rebalancing 131 Ampoule: What 5,047 K-Beauty Review Signals Show (2026)
+## Celladix Trouble Sebum Rebalancing 131 Ampoule: What 5,047 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/celladix-trouble-sebum-rebalancing-131-ampoule.html
 - Published: 2026-07-17
-- Summary: Celladix Trouble Sebum Rebalancing 131 Ampoule: 4.7★ from 5,047 K-beauty retail review records (83% five-star).
+- Summary: Celladix Trouble Sebum Rebalancing 131 Ampoule: 4.7★ from 5,047 Olive Young Korea review records (83% five-star).
 
-## Dr.G Red Blemish Clear Soothing Cream EX: What 1,946 K-Beauty Review Signals Show (2026)
+## Dr.G Red Blemish Clear Soothing Cream EX: What 1,946 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/dr-g-red-blemish-clear-soothing-cream-ex.html
 - Published: 2026-07-16
-- Summary: Dr.G Red Blemish Clear Soothing Cream EX: 5.0★ from 1,946 K-beauty retail review records (98% five-star).
+- Summary: Dr.G Red Blemish Clear Soothing Cream EX: 5.0★ from 1,946 Olive Young Korea review records (98% five-star).
 
-## Celimax The Vita A Retinal Shot Tightening Booster: What 2,006 K-Beauty Review Signals Show (2026)
+## Celimax The Vita A Retinal Shot Tightening Booster: What 2,006 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/celimax-the-vita-a-retinal-shot-tightening-booster.html
 - Published: 2026-07-15
-- Summary: Celimax The Vita A Retinal Shot Tightening Booster: 4.8★ from 2,006 K-beauty retail review records (86% five-star).
+- Summary: Celimax The Vita A Retinal Shot Tightening Booster: 4.8★ from 2,006 Olive Young Korea review records (86% five-star).
 
-## Celimax Tranexamic Acid Dark Spot Cream: What 1,149 K-Beauty Review Signals Show (2026)
+## Celimax Tranexamic Acid Dark Spot Cream: What 1,149 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/celimax-tranexamic-acid-dark-spot-cream.html
 - Published: 2026-07-14
-- Summary: Celimax Tranexamic Acid Dark Spot Cream: 4.9★ from 1,149 K-beauty retail review records (95% five-star).
+- Summary: Celimax Tranexamic Acid Dark Spot Cream: 4.9★ from 1,149 Olive Young Korea review records (95% five-star).
 
-## Arencia Vitamin C Booster Shot: What 582 K-Beauty Review Signals Show (2026)
+## Arencia Vitamin C Booster Shot: What 582 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/arencia-vitamin-c-booster-shot.html
 - Published: 2026-07-12
-- Summary: Arencia Vitamin C Booster Shot: 4.9★ from 582 K-beauty retail review records (95% five-star).
+- Summary: Arencia Vitamin C Booster Shot: 4.9★ from 582 Olive Young Korea review records (95% five-star).
 
-## Aestura Atobarrier 365 Hydro Soothing Cream: What 11,903 K-Beauty Review Signals Show (2026)
+## Aestura Atobarrier 365 Hydro Soothing Cream: What 11,903 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/aestura-atobarrier-365-hydro-soothing-cream.html
 - Published: 2026-07-10
-- Summary: Aestura Atobarrier 365 Hydro Soothing Cream: 4.8★ from 11,903 K-beauty retail review records (88% five-star).
+- Summary: Aestura Atobarrier 365 Hydro Soothing Cream: 4.8★ from 11,903 Olive Young Korea review records (88% five-star).
 
-## Abib Hyaluronic Boom Cream Water Tube: What 189 K-Beauty Review Signals Show (2026)
+## Abib Hyaluronic Boom Cream Water Tube: What 189 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/abib-hyaluronic-boom-cream-water-tube.html
 - Published: 2026-07-09
-- Summary: Abib Hyaluronic Boom Cream Water Tube: 5.0★ from 189 K-beauty retail review records (99% five-star).
+- Summary: Abib Hyaluronic Boom Cream Water Tube: 5.0★ from 189 Olive Young Korea review records (99% five-star).
 
-## Abib Hyaluronic Boom Serum Waterdrop: What 182 K-Beauty Review Signals Show (2026)
+## Abib Hyaluronic Boom Serum Waterdrop: What 182 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/abib-hyaluronic-boom-serum-waterdrop.html
 - Published: 2026-07-08
-- Summary: Abib Hyaluronic Boom Serum Waterdrop: 5.0★ from 182 K-beauty retail review records (100% five-star).
+- Summary: Abib Hyaluronic Boom Serum Waterdrop: 5.0★ from 182 Olive Young Korea review records (100% five-star).
 
-## innisfree Retinol Cica Pore Ampoule: What 799 K-Beauty Review Signals Show (2026)
+## innisfree Retinol Cica Pore Ampoule: What 799 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/innisfree-retinol-cica-pore-ampoule.html
 - Published: 2026-07-07
-- Summary: innisfree Retinol Cica Pore Ampoule: 5.0★ from 799 K-beauty retail review records (97% five-star).
+- Summary: innisfree Retinol Cica Pore Ampoule: 5.0★ from 799 Olive Young Korea review records (97% five-star).
 
-## Mediheal Madecassoside Blemish Repair Serum: What 41,856 K-Beauty Review Signals Show (2026)
+## Mediheal Madecassoside Blemish Repair Serum: What 41,856 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/mediheal-madecassoside-blemish-repair-serum.html
 - Published: 2026-07-03
-- Summary: Mediheal Madecassoside Blemish Repair Serum: 4.7★ from 41,856 K-beauty retail review records (82% five-star).
+- Summary: Mediheal Madecassoside Blemish Repair Serum: 4.7★ from 41,856 Olive Young Korea review records (82% five-star).
 
-## Anua PDRN Hyaluronic Acid Capsule Serum: What 19,105 K-Beauty Review Signals Show (2026)
+## Anua PDRN Hyaluronic Acid Capsule Serum: What 19,105 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-pdrn-hyaluronic-acid-capsule-serum.html
 - Published: 2026-07-02
-- Summary: Anua PDRN Hyaluronic Acid Capsule Serum: 4.8★ from 19,105 K-beauty retail review records (84% five-star).
+- Summary: Anua PDRN Hyaluronic Acid Capsule Serum: 4.8★ from 19,105 Olive Young Korea review records (84% five-star).
 
-## Anua PDRN Hyaluronic Acid Hydra Capsule Mist: What 5,711 K-Beauty Review Signals Show (2026)
+## Anua PDRN Hyaluronic Acid Hydra Capsule Mist: What 5,711 Olive Young Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/anua-pdrn-hyaluronic-acid-hydra-capsule-mist.html
 - Published: 2026-06-30
-- Summary: Anua PDRN Hyaluronic Acid Hydra Capsule Mist: 4.6★ from 5,711 K-beauty retail review records (76% five-star).
+- Summary: Anua PDRN Hyaluronic Acid Hydra Capsule Mist: 4.6★ from 5,711 Olive Young Korea review records (76% five-star).
 
 ## Meta
 
