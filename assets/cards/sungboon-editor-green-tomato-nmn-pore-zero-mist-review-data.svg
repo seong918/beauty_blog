@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Sungboon Editor Pore Zero Mist review snapshot</title>
+  <desc id="desc">Olive Young Korea displayed 5.0 out of 5 from 18 review records. At capture the product was 16th in skincare sales. Its five-star share displayed as 100 percent. The skin-type poll showed 70 percent for the oily-skin option with an undisclosed denominator.</desc>
+  <rect width="1200" height="630" rx="24" fill="#eef3e7"/>
+  <path d="M970 0h206q24 0 24 24v233a330 330 0 0 1-230-257Z" fill="#e1eace"/>
+  <g font-family="system-ui, sans-serif" fill="#234133">
+    <text x="60" y="62" font-size="25" font-weight="650">OLIVE YOUNG KOREA  ·  DEC 24, 2026</text>
+    <text x="60" y="137" font-size="56" font-weight="720">Pore Zero Mist</text>
+    <text x="63" y="182" font-size="31">Sungboon Editor Green Tomato NMN</text>
+    <rect x="60" y="222" width="560" height="315" rx="20" fill="#fff" stroke="#d6e2cf" stroke-width="2"/>
+    <text x="90" y="340" font-size="94" font-weight="750">5.0<tspan font-size="49"> / 5</tspan></text>
+    <text x="94" y="392" font-size="32" font-weight="650">18 review records</text>
+    <path d="M94 427h490" stroke="#d6e2cf" stroke-width="2"/>
+    <text x="94" y="478" font-size="28">100% displayed five-star share</text>
+    <rect x="652" y="222" width="488" height="315" rx="20" fill="#2b4c39"/>
+    <g fill="#f4f8ee">
+      <text x="683" y="300" font-size="50" font-weight="700">#16</text>
+      <text x="687" y="342" font-size="28">Skincare sales rank</text>
+      <path d="M687 373h414" stroke="#779486" stroke-width="2"/>
+      <text x="683" y="447" font-size="50" font-weight="700">70%</text>
+      <text x="687" y="489" font-size="28">Oily-skin poll option</text>
+    </g>
+    <text x="61" y="587" font-size="24">Retail snapshot  ·  Rounded shares  ·  Poll response count undisclosed</text>
+  </g>
+</svg>
