@@ -2,18 +2,6 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
-## Sungboon Editor Green Tomato NMN Pore Zero Mist: What 18 Review Records Show
-
-- URL: https://seong918.github.io/beauty_blog/posts/sungboon-editor-green-tomato-nmn-pore-zero-mist.html
-- Published: 2026-12-24
-- Summary: Sungboon Editor Green Tomato NMN Pore Zero Mist analysis with 5.0 stars from 18 Olive Young Korea review records, skincare sales rank 16, displayed star shares and shopper-poll results.
-- Rating: 5.0 / 5 from 18 review records (displayed 5★ 100%, 4★ 0%, 3★ 0%, 2★ 0%, 1★ 0%).
-- Skin-type poll: oily-skin option 70%, combination-skin option 22%, dry-skin option 9% (101% at displayed precision).
-- Concern poll: moisture 57%, soothing 26%, wrinkles or brightening 17%.
-- Irritation poll: gentle without irritation 96%, ordinary 4%, felt irritation 0%.
-- Offer context: skincare sales rank 16, 50 mL mist, ₩19,000 reference price and ₩13,900 listed price at capture.
-- Limits: small retail review base and undisclosed poll denominators. The article uses rounded displays and makes no inference about the formula, spray measurements, clinical effects, or individual compatibility.
-
 ## S.NATURE Aqua Squalane Mist: What 2,160 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-mist.html
