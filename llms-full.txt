@@ -2,6 +2,18 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Ongredients Berry Berry Pink Vita Capsule Lotion: What 157 Review Records Show
+
+- URL: https://seong918.github.io/beauty_blog/posts/ongredients-berry-berry-pink-vita-capsule-lotion.html
+- Published: 2026-12-25
+- Summary: Ongredients Berry Berry Pink Vita Capsule Lotion review data: 5.0 stars from 157 records, skincare sales rank 31, and shopper polls on December 25, 2026.
+- Rating: 5.0 / 5 from 157 review records (displayed 5★ 100%, 4★ 0%, 3★ 0%, 2★ 0%, 1★ 0%).
+- Skin-type poll: dry-skin option 57%, combination-skin option 38%, oily-skin option 5%.
+- Concern poll: moisture 77%, wrinkles or brightening 17%, soothing 6%.
+- Irritation poll: gentle without irritation 96%, ordinary 4%, felt irritation 0%.
+- Offer context: skincare sales rank 31, 150 mL lotion, ₩28,000 at capture.
+- Limits: early retail feedback and undisclosed poll denominators. The article uses rounded displays and gives no measurements of formula, feel, efficacy, or individual tolerance.
+
 ## S.NATURE Aqua Squalane Mist: What 2,160 Review Signals Show (2026)
 
 - URL: https://seong918.github.io/beauty_blog/posts/s-nature-aqua-squalane-mist.html
