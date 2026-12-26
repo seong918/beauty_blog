@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Gel spread diagram">
+<defs><linearGradient id="gel" x2="0" y2="1"><stop stop-color="#bfeae8"/><stop offset="1" stop-color="#489a9c"/></linearGradient></defs>
+<rect width="1200" height="440" fill="#f5eff3" rx="24"/>
+<g font-family="sans-serif" fill="#572442"><text x="60" y="76" font-size="36" font-weight="bold">How gel spreads · generic side view</text>
+<path d="M60 278H1140" stroke="#937388" stroke-width="4"/>
+<path fill="url(#gel)" d="M110 276 Q192 93 274 276Z M415 276 Q548 175 680 276Z M762 276 Q958 242 1140 276Z"/>
+<g font-size="30" text-anchor="middle"><text x="192" y="335">Bead</text><text x="548" y="335">Short swipe</text><text x="951" y="335">Thin film</text></g>
+<text x="60" y="403" font-size="23">Illustrative shapes only · no product measurements</text></g></svg>
