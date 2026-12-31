@@ -2,6 +2,17 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## COSRX The Blue Peptide Serum: What 1,258 Olive Young Reviews Show
+
+- URL: https://seong918.github.io/beauty_blog/posts/cosrx-the-blue-peptide-serum.html
+- Published: 2026-12-31
+- Summary: COSRX The Blue Peptide Serum earned 4.8 stars from 1,258 reviews on Olive Young Korea. What does the 100% combination skin answer tell a buyer?
+- Rating: 4.8 / 5 from 1,258 reviews (5★ 87%, 4★ 9%, 3★ 3%, 2★ 1%, 1★ 0%).
+- Skin type: combination 100%, dry 0%, oily 0%.
+- Concern: wrinkles or brightening 67%, soothing 33%, hydration 0%.
+- Irritation: gentle 67%, ordinary 33%, felt irritation 0%.
+- Limits: Unknown survey sizes and rounded shares.
+
 ## make p:rem NMN Firming Expert Ampoule: What 2,953 Olive Young Reviews Show
 
 - URL: https://seong918.github.io/beauty_blog/posts/make-prem-nmn-firming-expert-ampoule.html
