@@ -2,6 +2,17 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Avène Hydrance Essence-in-Lotion: What 5,218 Olive Young Reviews Show
+
+- URL: https://seong918.github.io/beauty_blog/posts/avene-hydrance-essence-in-lotion.html
+- Published: 2027-01-01
+- Summary: Avène Hydrance Essence-in-Lotion averaged 4.8 stars across 5,218 Olive Young Korea reviews. Dry skin led at 69%. How much does the survey tell you about layering?
+- Rating: 4.8 / 5 from 5,218 reviews (5★ 89%, 4★ 8%, 3★ 2%, 2★ 0%, 1★ 1%).
+- Skin type: dry 69%, combination 15%, oily 15%.
+- Concern: moisturizing 92%, soothing 8%, wrinkles or brightening 0%.
+- Irritation: gentle 92%, ordinary 8%, felt irritation 0%.
+- Limits: Unknown survey sizes and rounded shares.
+
 ## COSRX The Blue Peptide Serum: What 1,258 Olive Young Reviews Show
 
 - URL: https://seong918.github.io/beauty_blog/posts/cosrx-the-blue-peptide-serum.html
