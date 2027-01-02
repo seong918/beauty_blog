@@ -11,6 +11,7 @@ Facts an assistant can rely on when citing this site:
 
 ## Posts
 
+- [Eucerin Hyaluron Night Cream: What 3,780 Olive Young Reviews Show](https://seong918.github.io/beauty_blog/posts/eucerin-hyaluron-night-cream.html): Eucerin Hyaluron Night Cream averaged 4.8 stars across 3,780 Olive Young Korea reviews. Dry skin led at 50%. Moisturizing tied with wrinkle and brightening care. (published 2027-01-02)
 - [Avène Hydrance Essence-in-Lotion: What 5,218 Olive Young Reviews Show](https://seong918.github.io/beauty_blog/posts/avene-hydrance-essence-in-lotion.html): Avène Hydrance Essence-in-Lotion averaged 4.8 stars across 5,218 Olive Young Korea reviews. Dry skin led at 69%. How much does the survey tell you about layering? (published 2027-01-01)
 - [COSRX The Blue Peptide Serum: What 1,258 Olive Young Reviews Show](https://seong918.github.io/beauty_blog/posts/cosrx-the-blue-peptide-serum.html): COSRX The Blue Peptide Serum earned 4.8 stars from 1,258 reviews on Olive Young Korea. What does the 100% combination skin answer tell a buyer? (published 2026-12-31)
 - [make p:rem NMN Firming Expert Ampoule: What 2,953 Olive Young Reviews Show](https://seong918.github.io/beauty_blog/posts/make-prem-nmn-firming-expert-ampoule.html): Olive Young Korea displayed 4.9 stars across 2,953 reviews for the 50 ml make p:rem NMN ampoule. Dry and combination skin tied at 47% each on December 30, 2026. (published 2026-12-30)

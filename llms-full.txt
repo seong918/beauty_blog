@@ -2,6 +2,17 @@
 
 > Captured Olive Young aggregate review data, with scoped topic counts, metadata flags, and explicit limits. One section per covered product. Ratings, counts, and star shares are captured Olive Young Korea aggregates; publication dates and summaries are site metadata. Individual reviews are never quoted.
 
+## Eucerin Hyaluron Night Cream: What 3,780 Olive Young Reviews Show
+
+- URL: https://seong918.github.io/beauty_blog/posts/eucerin-hyaluron-night-cream.html
+- Published: 2027-01-02
+- Summary: Eucerin Hyaluron Night Cream averaged 4.8 stars across 3,780 Olive Young Korea reviews. Dry skin led at 50%. Moisturizing tied with wrinkle and brightening care.
+- Rating: 4.8 / 5 from 3,780 reviews (5★ 88%, 4★ 8%, 3★ 3%, 2★ 0%, 1★ 2%).
+- Skin type: dry 50%, combination 25%, oily 25%.
+- Concern: moisturizing 50%, soothing 0%, wrinkles or brightening 50%.
+- Irritation: gentle 75%, ordinary 0%, felt irritation 25%.
+- Limits: Unknown survey sizes and rounded shares.
+
 ## Avène Hydrance Essence-in-Lotion: What 5,218 Olive Young Reviews Show
 
 - URL: https://seong918.github.io/beauty_blog/posts/avene-hydrance-essence-in-lotion.html
